@@ -1,0 +1,182 @@
+{
+  "title": "Meters (Chandas) Quiz",
+  "description": "A quiz on Sanskrit prosody (chandas) — laghu/guru syllable weight, the eight trika gaṇas, common Vedic and classical metres, and reading metre notation in CDSL dictionaries.",
+  "source": {
+    "work": "CDSL Lexicographic & Prosodic Conventions",
+    "author": "Monier-Williams / Pingala tradition",
+    "year": 1899,
+    "note": "Prosodic rules follow standard Sanskrit chandas (laghu/guru, trika gaṇas); dictionary lookup items are verified against csl-orig/v02/mw/mw.txt."
+  },
+  "questions": [
+    {
+      "id": "CH-01", "group": "basics", "type": "concept", "difficulty": "easy",
+      "question": "What is the fundamental distinction in Sanskrit prosody (chandas) — and why does it differ from English stress meter?",
+      "answer": "Sanskrit meter is quantitative (based on syllable weight, laghu 'light' vs. guru 'heavy'), not stress-based. A laghu syllable counts as 1 mātrā (mora) and a guru syllable counts as 2 mātrās.",
+      "tags": ["basics", "weight"]
+    },
+    {
+      "id": "CH-02", "group": "basics", "type": "multiple-choice", "difficulty": "easy",
+      "question": "Which syllable is laghu (light, 1 mātrā)?",
+      "options": ["any syllable containing a long vowel (ā, ī, ū, e, ai, o, au)", "a short vowel followed by anusvāra (ṁ) or visarga (ḥ)", "a short vowel followed by a conjunct consonant (e.g. rak-ta)", "a short vowel followed by at most one consonant before the next vowel (e.g. ka-ra)"],
+      "answer": "a short vowel followed by at most one consonant before the next vowel (e.g. ka-ra)",
+      "explanation": "A syllable is laghu only when its vowel is short (a, i, u, ṛ, ḷ) AND it is not followed by a conjunct consonant, anusvāra, or visarga.",
+      "tags": ["basics", "weight"]
+    },
+    {
+      "id": "CH-03", "group": "basics", "type": "multiple-choice", "difficulty": "medium",
+      "question": "In the word dharma (dh-a-r-m-a), why is the first syllable dhar- counted as guru (heavy)?",
+      "options": ["its short vowel a is followed by a conjunct consonant (rm)", "it is the first syllable of the word", "the vowel a is inherently long", "it begins with an aspirated consonant dh"],
+      "answer": "its short vowel a is followed by a conjunct consonant (rm)",
+      "explanation": "Samyoge guru: a short vowel followed by two or more consonants (a conjunct) closes the syllable and makes it heavy (guru).",
+      "tags": ["basics", "weight"]
+    },
+    {
+      "id": "CH-04", "group": "basics", "type": "multiple-choice", "difficulty": "medium",
+      "question": "How is the final syllable of a verse quarter (pāda) treated in classical Sanskrit meters?",
+      "options": ["it must always be laghu", "it may be counted as guru even if its vowel is short (pādānta-guru / anceps)", "it counts as 3 mātrās", "it is always dropped in scansion"],
+      "answer": "it may be counted as guru even if its vowel is short (pādānta-guru / anceps)",
+      "explanation": "By the standard rule (pādānte tv avikalpena guruḥ), the last syllable of a pāda can count as heavy regardless of vowel length.",
+      "tags": ["basics", "weight"]
+    },
+    {
+      "id": "CH-05", "group": "ganas", "type": "concept", "difficulty": "medium",
+      "question": "What is a gaṇa in Sanskrit prosody, and how does the mnemonic yamātārājabhānasalagāḥ work?",
+      "answer": "A gaṇa is a 3-syllable foot (trika). Reading any 3 consecutive syllables from ya-mā-tā-rā-ja-bhā-na-sa-la-gāḥ gives the weight pattern of the gaṇa named by its first syllable: e.g. ya-mā-tā = L-G-G (ya-gaṇa); bhā-na-sa = G-L-L (bha-gaṇa). Final la = laghu, gāḥ = guru.",
+      "tags": ["ganas"]
+    },
+    {
+      "id": "CH-06", "group": "ganas", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Using yamātārājabhānasalagāḥ, what is the pattern of ma-gaṇa (mā-tā-rā)?",
+      "options": ["G-G-G (all three heavy)", "L-G-L", "G-L-G", "L-L-L (all three light)"],
+      "answer": "G-G-G (all three heavy)",
+      "explanation": "mā-tā-rā has three long vowels, so ma-gaṇa is G-G-G (molossus). Its opposite is na-gaṇa (na-sa-la = L-L-L).",
+      "tags": ["ganas"]
+    },
+    {
+      "id": "CH-07", "group": "ganas", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Which gaṇa has three light syllables (L-L-L)?",
+      "options": ["sa-gaṇa (sa-la-gāḥ)", "ta-gaṇa (tā-rā-ja)", "ra-gaṇa (rā-ja-bhā)", "na-gaṇa (na-sa-la)"],
+      "answer": "na-gaṇa (na-sa-la)",
+      "explanation": "na-sa-la consists of three short open syllables, giving L-L-L (tribrach).",
+      "tags": ["ganas"]
+    },
+    {
+      "id": "CH-08", "group": "ganas", "type": "multiple-choice", "difficulty": "hard",
+      "question": "In Pingala's Chandaḥśāstra and dictionary entries like MW, what do the single letters l (ल) and g (ग) stand for at the end of a metre formula?",
+      "options": ["long and short vowels only", "laghu (light) and guru (heavy) single syllables", "left and right caesura", "line number and stanza number"],
+      "answer": "laghu (light) and guru (heavy) single syllables",
+      "explanation": "When a pāda length isn't a multiple of 3 (e.g. 11-syllable Indravajrā: ta-ta-ja-ga-ga = 3+3+3+1+1), leftover single syllables are written as l (laghu) and g (guru).",
+      "tags": ["ganas", "notation"]
+    },
+    {
+      "id": "CH-09", "group": "metres", "type": "multiple-choice", "difficulty": "easy",
+      "question": "How many syllables per quarter (pāda) does the standard epic śloka (anuṣṭubh) have?",
+      "options": ["8 syllables × 3 pādas (24 total)", "8 syllables × 4 pādas (32 total)", "11 syllables × 4 pādas (44 total)", "12 syllables × 4 pādas (48 total)"],
+      "answer": "8 syllables × 4 pādas (32 total)",
+      "explanation": "Anuṣṭubh (epic śloka) has four 8-syllable quarters (32 syllables per verse) — the workhorse metre of the Mahābhārata, Rāmāyaṇa, and Purāṇas.",
+      "tags": ["metres"]
+    },
+    {
+      "id": "CH-10", "group": "metres", "type": "multiple-choice", "difficulty": "easy",
+      "question": "Which Vedic metre has 24 syllables arranged as 3 pādas of 8 syllables each?",
+      "options": ["Vasantatilakā", "Triṣṭubh", "Jagatī", "Gāyatrī"],
+      "answer": "Gāyatrī",
+      "explanation": "Gāyatrī is 3 × 8 = 24 syllables (named after the famous RV 3.62.10 Gāyatrī verse). Triṣṭubh is 4 × 11 = 44, and Jagatī is 4 × 12 = 48.",
+      "tags": ["metres", "vedic"]
+    },
+    {
+      "id": "CH-11", "group": "metres", "type": "multiple-choice", "difficulty": "medium",
+      "question": "What distinguishes Indravajrā (4 × 11 syllables) from Upendravajrā (also 4 × 11 syllables)?",
+      "options": ["Indravajrā is only Vedic", "Indravajrā starts with a guru (ta-ta-ja-g-g), while Upendravajrā starts with a laghu (ja-ta-ja-g-g)", "Upendravajrā has a caesura after syllable 3", "Indravajrā has 12 syllables"],
+      "answer": "Indravajrā starts with a guru (ta-ta-ja-g-g), while Upendravajrā starts with a laghu (ja-ta-ja-g-g)",
+      "explanation": "Both are 11-syllable triṣṭubh-family metres; mixing Indravajrā and Upendravajrā pādas in one stanza produces Upajāti.",
+      "tags": ["metres"]
+    },
+    {
+      "id": "CH-12", "group": "metres", "type": "multiple-choice", "difficulty": "medium",
+      "question": "What is the pause or word-break inside a longer pāda (e.g. after syllables 4, 6, or 7) called in Sanskrit prosody?",
+      "options": ["upasarga", "pratyaya", "yati (caesura)", "saṃdhi"],
+      "answer": "yati (caesura)",
+      "explanation": "Yati is the mandatory word-boundary pause within a pāda — e.g. Śārdūlavikrīḍita (19 syllables) has yati after syllable 12.",
+      "tags": ["metres", "notation"]
+    },
+    {
+      "id": "CH-13", "group": "metres", "type": "multiple-choice", "difficulty": "hard",
+      "question": "Why does a long classical stanza like Śārdūlavikrīḍita (19 syllables × 4) or Sragdharā (21 syllables × 4) help you parse compounds?",
+      "options": ["it only uses 1st-case nouns", "it omits all prefixes", "yati (caesura) forces a word or compound-member break at a fixed syllable", "it forbids sandhi between words"],
+      "answer": "yati (caesura) forces a word or compound-member break at a fixed syllable",
+      "explanation": "Knowing the metre's yati tells you where a word boundary is expected, helping split long samāsas before looking them up.",
+      "tags": ["metres", "lookup"]
+    },
+    {
+      "id": "CH-14", "group": "lookup", "type": "concept", "difficulty": "medium",
+      "question": "Why do Monier-Williams and Apte list metres like Indravajrā, Vasantatilakā, or Śārdūlavikrīḍita as dictionary headwords?",
+      "answer": "In Sanskrit lexicography, metre names are regular nouns (often feminine names of metres) with definitions giving their syllable count, gaṇa formula, and classical source (such as Śrutabodha or Pingala).",
+      "tags": ["lookup"]
+    },
+    {
+      "id": "CH-15", "group": "lookup", "type": "lookup", "difficulty": "easy",
+      "prompt": "Look up chandas ('metre, prosody; sacred hymn') in MW.",
+      "word": "chandas",
+      "iast": "chandas",
+      "answer": "404b",
+      "printRef": "404b",
+      "cdsl": {
+        "entryId": "75512",
+        "page": "404b",
+        "slp1": "Candas",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=Candas&input=slp1&output=iast"
+      },
+      "note": "Notice SLP1 uses C for ch (Candas).",
+      "tags": ["lookup"]
+    },
+    {
+      "id": "CH-16", "group": "lookup", "type": "lookup", "difficulty": "medium",
+      "prompt": "Look up śloka ('stanza, epic 4×8-syllable verse') in MW.",
+      "word": "sloka",
+      "iast": "śloka",
+      "answer": "1104c",
+      "printRef": "1104c",
+      "cdsl": {
+        "entryId": "224151",
+        "page": "1104c",
+        "slp1": "Sloka",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=Sloka&input=slp1&output=iast"
+      },
+      "note": "In SLP1, ś is S (Sloka).",
+      "tags": ["lookup"]
+    },
+    {
+      "id": "CH-17", "group": "lookup", "type": "lookup", "difficulty": "medium",
+      "prompt": "Look up gāyatrī ('the 3×8-syllable Vedic metre') in MW.",
+      "word": "gayatri",
+      "iast": "gāyatrī",
+      "answer": "352c",
+      "printRef": "352c",
+      "cdsl": {
+        "entryId": "64620",
+        "page": "352c",
+        "slp1": "gAyatrI",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=gAyatrI&input=slp1&output=iast"
+      },
+      "note": "Listed under gAyatrI in SLP1.",
+      "tags": ["lookup", "metres"]
+    },
+    {
+      "id": "CH-18", "group": "lookup", "type": "lookup", "difficulty": "hard",
+      "prompt": "Look up indravajrā ('the 4×11-syllable classical metre') in MW.",
+      "word": "indravajra",
+      "iast": "indravajrā",
+      "answer": "166c",
+      "printRef": "166c",
+      "cdsl": {
+        "entryId": "29095",
+        "page": "166c",
+        "slp1": "indravajrA",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=indravajrA&input=slp1&output=iast"
+      },
+      "note": "MW gives the syllable count and prosodic formula directly in the entry.",
+      "tags": ["lookup", "metres"]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "Verbs & Conjugation Quiz",
+  "description": "A quiz on Sanskrit verbs — dhātus, the ten gaṇas, lakāras, upasargas, and tracing inflected forms back to their dictionary root.",
+  "source": {
+    "work": "A Practical Sanskrit Introductory",
+    "author": "Charles Wikner",
+    "year": 1996,
+    "file": "src/wikner.pdf",
+    "lessons": [5, 6, 7, 8, 9],
+    "note": "Verb classes, tenses, and root-tracing moves are grounded in Wikner Lessons 5–9 and the Reading Monier-Williams guide (entries are filed under the bare dhātu, not inflected forms)."
+  },
+  "questions": [
+    {
+      "id": "VB-01", "group": "basics", "type": "concept", "difficulty": "easy",
+      "question": "Why will searching a CDSL dictionary for an inflected verb like bhavati ('he/she becomes') usually miss or land on a derived noun instead of the verb?",
+      "answer": "Sanskrit dictionaries file verbs under their bare root (dhātu) — here √bhū — not under conjugated forms. To look up bhavati, strip the tense/person ending and any class sign (vikaraṇa) to recover the root.",
+      "tags": ["basics", "lookup"]
+    },
+    {
+      "id": "VB-02", "group": "basics", "type": "multiple-choice", "difficulty": "easy",
+      "question": "What is the grammatical term for a bare verbal root in Sanskrit lexicography?",
+      "options": ["prātipadika", "dhātu", "pada", "samāsa"],
+      "answer": "dhātu",
+      "explanation": "A dhātu is the uninflected verbal root (e.g. √gam, √kṛ, √bhū) under which Monier-Williams, PWG, and Apte list verbal meanings.",
+      "tags": ["basics"]
+    },
+    {
+      "id": "VB-03", "group": "basics", "type": "multiple-choice", "difficulty": "easy",
+      "question": "What do the voice labels parasmaipada ('word for another') and ātmanepada ('word for oneself') indicate in a verb entry?",
+      "options": ["singular vs. plural number", "present vs. future tense", "root vs. causal stem", "active vs. middle/reflexive personal endings"],
+      "answer": "active vs. middle/reflexive personal endings",
+      "explanation": "Parasmaipada (P.) and ātmanepada (Ā.) are the two sets of personal endings; roots taking both are marked ubhayapada (U. or P. Ā.).",
+      "tags": ["basics", "voice"]
+    },
+    {
+      "id": "VB-04", "group": "basics", "type": "multiple-choice", "difficulty": "medium",
+      "question": "In MW or Apte, what does the abbreviation 'Ā.' (or 'Ātm.') after a verb root tell you?",
+      "options": ["it takes ātmanepada endings", "it belongs to the 10th gaṇa", "it is an indeclinable", "it is only used in the aorist"],
+      "answer": "it takes ātmanepada endings",
+      "explanation": "Dictionaries mark voice with P. (parasmaipada), Ā. (ātmanepada), or both; this determines which set of endings (e.g. -ti vs. -te) the verb uses.",
+      "tags": ["basics", "voice"]
+    },
+    {
+      "id": "VB-05", "group": "classes", "type": "multiple-choice", "difficulty": "easy",
+      "question": "Into how many present-system classes (gaṇas) does traditional Sanskrit grammar group verbal roots?",
+      "options": ["8", "10", "4", "12"],
+      "answer": "10",
+      "explanation": "Roots are divided into 10 gaṇas (classes 1–10), named after their first root (bhvādi, adādi, etc.), each with its own stem-forming sign (vikaraṇa).",
+      "tags": ["ganas"]
+    },
+    {
+      "id": "VB-06", "group": "classes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Why does √bhū (class 1) yield bhavati, while √kṛ (class 8) yields karoti?",
+      "options": ["√bhū has an upasarga", "√bhū is ātmanepada and √kṛ is parasmaipada", "each gaṇa adds a different stem sign (vikaraṇa) before the endings", "√kṛ is in the future tense"],
+      "answer": "each gaṇa adds a different stem sign (vikaraṇa) before the endings",
+      "explanation": "Class 1 strengthens the root vowel to guṇa and adds -a- (bhū → bho + a → bhava-ti); class 8 adds -o-/-u- (kṛ → kar-o-ti).",
+      "tags": ["ganas"]
+    },
+    {
+      "id": "VB-07", "group": "classes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "In the present stem gacchati ('goes'), what is the underlying dhātu?",
+      "options": ["√gam", "√gā", "√gacch", "√gṛh"],
+      "answer": "√gam",
+      "explanation": "Four common roots substitute -cch- in the present stem; √gam → gacchati is the classic example. Searching gacch in MW will not give you the root entry.",
+      "tags": ["ganas", "stem-change"]
+    },
+    {
+      "id": "VB-08", "group": "classes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "What does the initial a- (the augment) in agacchat ('he/she went') signal?",
+      "options": ["future tense", "past tense (imperfect / laṅ, or aorist)", "negative prefix a- ('not')", "imperative mood"],
+      "answer": "past tense (imperfect / laṅ, or aorist)",
+      "explanation": "Before a conjugated verb stem, a- is the past-tense augment (and combines with a preceding vowel or upasarga by sandhi — e.g. pra + agacchat → prāgacchat).",
+      "tags": ["lakaras"]
+    },
+    {
+      "id": "VB-09", "group": "classes", "type": "multiple-choice", "difficulty": "hard",
+      "question": "How is the perfect tense (liṭ, e.g. cakāra from √kṛ, jagāma from √gam) formed so you can spot it in a text?",
+      "options": ["present stem + -ta participle", "prefix vi- + guṇa", "augment a- + -sya- suffix", "reduplication of the initial syllable + special endings"],
+      "answer": "reduplication of the initial syllable + special endings",
+      "explanation": "The perfect (liṭ) reduplicates the root's initial consonant (kṛ → ca-kār-a, gam → ja-gām-a) without the a- augment. Strip the reduplicated syllable to find the root.",
+      "tags": ["lakaras"]
+    },
+    {
+      "id": "VB-10", "group": "classes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Which marker in a verb form like gamiṣyati ('will go') or kariṣyati ('will do') signals the future tense (lṛṭ)?",
+      "options": ["a- augment", "reduplication", "-sya- / -iṣya-", "-ya- passive"],
+      "answer": "-sya- / -iṣya-",
+      "explanation": "The simple future (lṛṭ) inserts -sya- or -iṣya- between the guṇated root and the personal endings.",
+      "tags": ["lakaras"]
+    },
+    {
+      "id": "VB-11", "group": "prefixes", "type": "concept", "difficulty": "medium",
+      "question": "You encounter prāgacchat ('he came forward / arrived') in a text. What two steps recover the dictionary root?",
+      "answer": "1) Undo the vowel sandhi and strip the upasarga pra- (prāgacchat → pra + agacchat); 2) strip the past augment a- and present stem gaccha- to reach √gam (and check pra-gam under √gam or pra-).",
+      "tags": ["upasarga", "lookup"]
+    },
+    {
+      "id": "VB-12", "group": "prefixes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Where does Monier-Williams (MW) list prefixed verbs like sam-√gam ('to come together') or upa-√diś ('to point out, teach')?",
+      "options": ["only under the unprefixed root √gam", "only in a separate appendix", "under the 3rd person singular present form", "as sub-entries under the upasarga (e.g. sam-gam) and/or cross-referenced from the root"],
+      "answer": "as sub-entries under the upasarga (e.g. sam-gam) and/or cross-referenced from the root",
+      "explanation": "In MW, prefixed verbs have their own entries under the prefix+root (e.g. sam-gam, upa-diś) as well as notes under the root.",
+      "tags": ["upasarga", "lookup"]
+    },
+    {
+      "id": "VB-13", "group": "prefixes", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Which non-finite verb form is listed directly as its own headword in MW (because it declines like an adjective/noun)?",
+      "options": ["past passive participle in -ta / -na (e.g. kṛta, gata)", "2nd person dual imperative", "1st person plural present", "3rd person singular imperfect"],
+      "answer": "past passive participle in -ta / -na (e.g. kṛta, gata)",
+      "explanation": "Participles (like kṛta, gata, prāpta) and infinitives/gerunds often have their own headword entries in MW, whereas finite conjugated forms do not.",
+      "tags": ["participles", "lookup"]
+    },
+    {
+      "id": "VB-14", "group": "prefixes", "type": "multiple-choice", "difficulty": "hard",
+      "question": "In a passive verb like kriyate ('is done') or dīyate ('is given'), what stem sign sits between the root and the ātmanepada ending?",
+      "options": ["-nu- (class 5)", "-sya- (future)", "-aya- (causal)", "-ya- (with weak root grade)"],
+      "answer": "-ya- (with weak root grade)",
+      "explanation": "The passive adds -ya- to the weak grade of the root (√kṛ → kriyate, √dā → dīyate) and always takes ātmanepada endings.",
+      "tags": ["voice", "stem-change"]
+    },
+    {
+      "id": "VB-15", "group": "lookup", "type": "trace-to-dhatu", "difficulty": "easy",
+      "prompt": "Trace the inflected form bhavati ('he/she becomes') to its dhātu in MW.",
+      "word": "bhavati",
+      "iast": "bhavati",
+      "gloss": "becomes, is",
+      "answer": {
+        "dhatu": "bhū",
+        "dhatuIast": "bhū",
+        "mw": "760a",
+        "rootMeaning": "to become, be, arise",
+        "analysis": "Class 1 present stem bhava- (guṇa of √bhū → bho + -a-) + 3sg. P. -ti",
+        "dhatuRefs": [
+          {
+            "dhatuIast": "bhū",
+            "slp1": "BU",
+            "page": "760a",
+            "entryId": "151456",
+            "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=BU&input=slp1&output=iast"
+          }
+        ]
+      },
+      "tags": ["lookup", "trace-to-dhatu"]
+    },
+    {
+      "id": "VB-16", "group": "lookup", "type": "trace-to-dhatu", "difficulty": "medium",
+      "prompt": "Trace the perfect form cakāra ('he/she made, did') to its dhātu in MW.",
+      "word": "cakāra",
+      "iast": "cakāra",
+      "gloss": "made, did",
+      "answer": {
+        "dhatu": "kṛ",
+        "dhatuIast": "kṛ",
+        "mw": "300c",
+        "rootMeaning": "to do, make, perform",
+        "analysis": "3sg. P. perfect (liṭ): reduplication ca- + vṛddhi stem kār- + -a",
+        "dhatuRefs": [
+          {
+            "dhatuIast": "kṛ",
+            "slp1": "kf",
+            "page": "300c",
+            "entryId": "54148",
+            "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=kf&input=slp1&output=iast"
+          }
+        ]
+      },
+      "tags": ["lookup", "trace-to-dhatu"]
+    },
+    {
+      "id": "VB-17", "group": "lookup", "type": "trace-to-dhatu", "difficulty": "medium",
+      "prompt": "Trace the reduplicated present dadāti ('he/she gives') to its dhātu in MW.",
+      "word": "dadāti",
+      "iast": "dadāti",
+      "gloss": "gives",
+      "answer": {
+        "dhatu": "dā",
+        "dhatuIast": "dā",
+        "mw": "464c",
+        "rootMeaning": "to give, grant, bestow",
+        "analysis": "Class 3 (juhotyādi) reduplicated present: da-dā-ti from √dā",
+        "dhatuRefs": [
+          {
+            "dhatuIast": "dā",
+            "slp1": "dA",
+            "page": "464c",
+            "entryId": "89221",
+            "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=dA&input=slp1&output=iast"
+          }
+        ]
+      },
+      "tags": ["lookup", "trace-to-dhatu"]
+    },
+    {
+      "id": "VB-18", "group": "lookup", "type": "lookup", "difficulty": "medium",
+      "prompt": "Look up the past passive participle prāpta ('obtained, reached' ← pra + √āp) as its own MW headword.",
+      "word": "prāpta",
+      "iast": "prāpta",
+      "answer": "707b",
+      "printRef": "707b",
+      "cdsl": {
+        "entryId": "140032",
+        "page": "707b",
+        "slp1": "prApta",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=prApta&input=slp1&output=iast"
+      },
+      "note": "Past passive participles in -ta/-na have their own headword entries in MW.",
+      "tags": ["lookup", "participles"]
+    }
+  ]
+}

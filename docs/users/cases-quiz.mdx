@@ -1,0 +1,36 @@
+---
+id: cases-quiz
+title: Noun cases & declension (quiz)
+description: "Practice Sanskrit noun cases (vibhakti), three numbers, stem vs. inflected endings, consonant-stem alternations, and recovering dictionary headwords. 18 self-check questions."
+sidebar_label: Noun cases quiz
+---
+_Created: 02-12-2026 · Last updated: 02-12-2026_
+
+
+import Quiz from '@site/src/components/Quiz';
+import data from '@site/src/data/cases-quiz.json';
+
+# Noun cases & declension (quiz)
+
+Monier-Williams and Böhtlingk–Roth file nouns under their **uninflected stem (*prātipadika*)**,
+not under case-inflected forms — so *rājñā*, *pituḥ*, or *nareṣu* require stripping the case
+ending (and sometimes reversing a stem alternation) before you search. These 18 questions drill
+the eight cases, common vowel and consonant stems, and the lookup move, grounded in Lessons 4–9
+of Charles Wikner's *A Practical Sanskrit Introductory* and the
+[Reading Monier-Williams](reading-monier-williams.mdx) guide.
+
+## Basics & the 8 cases
+
+<Quiz data={data} group="basics" title="Quiz · vibhakti and numbers" />
+
+## Vowel-stem endings
+
+<Quiz data={data} group="forms" title="Quiz · common case endings" />
+
+## Consonant stems & pronouns
+
+<Quiz data={data} group="stems" title="Quiz · stem alternations and pronouns" />
+
+## Dictionary lookup
+
+<Quiz data={data} group="lookup" title="Quiz · recover the MW headword stem" />

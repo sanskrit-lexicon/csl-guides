@@ -20,6 +20,8 @@ const sidebars = {
         'users/devanagari-quiz',
         'users/sandhi-quiz',
         'users/samasa-quiz',
+        'users/verbs-quiz',
+        'users/cases-quiz',
         'users/reading-monier-williams',
         'users/reading-pwg',
         'users/reading-pw',

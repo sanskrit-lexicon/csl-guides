@@ -1,0 +1,186 @@
+{
+  "title": "Noun Cases & Declension Quiz",
+  "description": "A quiz on Sanskrit noun cases (vibhakti), three numbers, stem vs. inflected endings, consonant-stem alternations, and recovering dictionary headwords.",
+  "source": {
+    "work": "A Practical Sanskrit Introductory",
+    "author": "Charles Wikner",
+    "year": 1996,
+    "file": "src/wikner.pdf",
+    "lessons": [4, 5, 6, 7, 8, 9],
+    "note": "Case functions and declension patterns are grounded in Wikner Lessons 4–9; dictionary lookup follows MW/PWG convention (nouns are filed under the prātipadika stem, except Apte which often uses nominative singular)."
+  },
+  "questions": [
+    {
+      "id": "NC-01", "group": "basics", "type": "concept", "difficulty": "easy",
+      "question": "Why does a word like rājñā ('by the king') or nareṣu ('among men') not appear as a headword in Monier-Williams?",
+      "answer": "MW and PWG file nouns under their uninflected stem (prātipadika) — here rājan and nara — not under case-inflected forms. (Note: Apte AP90 often uses the nominative singular, e.g. rājā, instead.)",
+      "tags": ["basics", "lookup"]
+    },
+    {
+      "id": "NC-02", "group": "basics", "type": "multiple-choice", "difficulty": "easy",
+      "question": "How many grammatical cases (vibhakti, counting vocative) and numbers does Sanskrit declension have?",
+      "options": ["8 cases × 3 numbers (singular, dual, plural)", "6 cases × 2 numbers", "7 cases × 3 numbers", "4 cases × 3 numbers"],
+      "answer": "8 cases × 3 numbers (singular, dual, plural)",
+      "explanation": "Sanskrit has 7 numbered cases (prathamā through saptamī) plus the vocative (sambodhana), across singular (ekavacana), dual (dvivacana), and plural (bahuvacana).",
+      "tags": ["basics"]
+    },
+    {
+      "id": "NC-03", "group": "basics", "type": "multiple-choice", "difficulty": "easy",
+      "question": "Which case marks the instrument or agent of a passive verb ('by / with') — e.g. narena ('by the man')?",
+      "options": ["ablative (pañcamī, 5th)", "dative (caturthī, 4th)", "instrumental (tṛtīyā, 3rd)", "locative (saptamī, 7th)"],
+      "answer": "instrumental (tṛtīyā, 3rd)",
+      "explanation": "The 3rd case (tṛtīyā) expresses means/instrument ('with X') and the agent of a passive construction ('by X').",
+      "tags": ["basics", "cases"]
+    },
+    {
+      "id": "NC-04", "group": "basics", "type": "multiple-choice", "difficulty": "medium",
+      "question": "Which case expresses 'from / out of / because of' — e.g. grāmāt ('from the village')?",
+      "options": ["ablative (pañcamī, 5th)", "accusative (dvitīyā, 2nd)", "genitive (ṣaṣṭhī, 6th)", "locative (saptamī, 7th)"],
+      "answer": "ablative (pañcamī, 5th)",
+      "explanation": "The 5th case (pañcamī) marks separation, source, or cause ('from', 'than' in comparisons).",
+      "tags": ["basics", "cases"]
+    },
+    {
+      "id": "NC-05", "group": "forms", "type": "multiple-choice", "difficulty": "easy",
+      "question": "If you see the ending -eṣu or -āsu (e.g. nareṣu, senāsu), which case and number are you looking at?",
+      "options": ["instrumental plural", "genitive plural", "nominative plural", "locative plural"],
+      "answer": "locative plural",
+      "explanation": "Locative plural ends in -su (turned into -ṣu after any vowel other than a/ā, or after k/r), meaning 'in / among / at'.",
+      "tags": ["forms", "cases"]
+    },
+    {
+      "id": "NC-06", "group": "forms", "type": "multiple-choice", "difficulty": "medium",
+      "question": "What does the ending -ānām / -īnām / -ūnām (e.g. narāṇām) mark?",
+      "options": ["accusative singular", "genitive plural ('of the …')", "dative singular", "ablative dual"],
+      "answer": "genitive plural ('of the …')",
+      "explanation": "Genitive plural of vowel stems regularly ends in -nām with lengthening of the stem vowel (and ṇ retroflexion after r/ṛ/ṣ).",
+      "tags": ["forms", "cases"]
+    },
+    {
+      "id": "NC-07", "group": "forms", "type": "multiple-choice", "difficulty": "medium",
+      "question": "In neuter a-stems (like phala 'fruit'), which two cases have identical endings -am (sg.), -e (du.), -āni (pl.)?",
+      "options": ["instrumental and dative", "dative and ablative", "nominative and accusative", "genitive and locative"],
+      "answer": "nominative and accusative",
+      "explanation": "Across all Sanskrit neuter declensions, nominative and accusative are identical in every number (sg. -m, du. -ī/-e, pl. -āni/-īni/-ūni).",
+      "tags": ["forms"]
+    },
+    {
+      "id": "NC-08", "group": "forms", "type": "multiple-choice", "difficulty": "medium",
+      "question": "A feminine ā-stem like senā ('army') shows senāyāḥ in the singular. Which two cases share that -āyāḥ ending?",
+      "options": ["nominative and accusative singular", "ablative and genitive singular", "locative and vocative singular", "instrumental and dative singular"],
+      "answer": "ablative and genitive singular",
+      "explanation": "In feminine ā-stems, ablative and genitive singular share -āyāḥ (while dative is -āyai and locative is -āyām).",
+      "tags": ["forms"]
+    },
+    {
+      "id": "NC-09", "group": "stems", "type": "multiple-choice", "difficulty": "medium",
+      "question": "You see rājñā ('by the king') or rājñaḥ ('of the king'). What is the dictionary stem (prātipadika) in MW?",
+      "options": ["rāj", "rājā", "rājña", "rājan"],
+      "answer": "rājan",
+      "explanation": "Consonant stems in -an drop the a in weak cases (rājan → rājñ-ā, rājñ-aḥ) and drop the n in nominative singular (rājā). MW files it under rājan.",
+      "tags": ["stems", "lookup"]
+    },
+    {
+      "id": "NC-10", "group": "stems", "type": "multiple-choice", "difficulty": "medium",
+      "question": "You see pitā ('father', nom. sg.) and pituḥ ('of the father', gen. sg.). What is the dictionary stem in MW?",
+      "options": ["pitar", "pitṛ", "pitā", "pitu"],
+      "answer": "pitṛ",
+      "explanation": "Nouns of relationship in -ṛ show -ā in nominative singular (pitā) and -uḥ in ablative/genitive singular (pituḥ). Their dictionary headword is the -ṛ stem (pitṛ).",
+      "tags": ["stems", "lookup"]
+    },
+    {
+      "id": "NC-11", "group": "stems", "type": "multiple-choice", "difficulty": "hard",
+      "question": "In consonant-stem nouns like vāc ('speech') or marut ('wind'), why does the nominative singular vāk differ from instrumental vācā?",
+      "options": ["it is an irregular plural", "vāk is a different word", "word-final palatals (c/j) become velar/stop (k/ṭ) when no ending follows", "a vowel was dropped by sandhi"],
+      "answer": "word-final palatals (c/j) become velar/stop (k/ṭ) when no ending follows",
+      "explanation": "In zero-ending nominative singular, final c cannot stand at the end of a word and reverts to k (vāc → vāk; before voiced sounds, vāg). MW lists it under vāc.",
+      "tags": ["stems"]
+    },
+    {
+      "id": "NC-12", "group": "stems", "type": "multiple-choice", "difficulty": "medium",
+      "question": "You find manasā ('with the mind') and manaḥ ('mind', nom. sg.). What is the stem?",
+      "options": ["manas", "mana", "man", "mano"],
+      "answer": "manas",
+      "explanation": "Neuter -as stems show -aḥ (from -as) in nom./acc. sg. and -as- before vowel endings (manas-ā, manas-i). The stem is manas.",
+      "tags": ["stems"]
+    },
+    {
+      "id": "NC-13", "group": "stems", "type": "multiple-choice", "difficulty": "hard",
+      "question": "Personal pronouns change stem across cases: aham ('I'), mām ('me'), mama ('my'), asmākam ('our'). Under what headword does MW file this pronoun?",
+      "options": ["aham", "mama", "asmad", "mad"],
+      "answer": "asmad",
+      "explanation": "MW files the 1st-person pronoun under asmad (and 2nd-person under yuṣmad), even though the singular nominative is aham (tvam for 2nd person).",
+      "tags": ["stems", "pronouns", "lookup"]
+    },
+    {
+      "id": "NC-14", "group": "stems", "type": "concept", "difficulty": "medium",
+      "question": "How do Monier-Williams (MW) and Apte (AP90) differ on headword forms for nouns like rājan / rājā or pitṛ / pitā?",
+      "answer": "MW and PWG use the bare prātipadika stem (rājan, pitṛ), whereas Apte (AP90) often lists the nominative singular (rājā, pitā) or marks stem differences — which is why CDSL's getsuggest resolver matters across dictionaries.",
+      "tags": ["stems", "lookup"]
+    },
+    {
+      "id": "NC-15", "group": "lookup", "type": "lookup", "difficulty": "easy",
+      "prompt": "Look up the a-stem noun nara ('man', from forms like nareṇa / nareṣu) in MW.",
+      "word": "nara",
+      "iast": "nara",
+      "answer": "528c",
+      "printRef": "528c",
+      "cdsl": {
+        "entryId": "104026",
+        "page": "528c",
+        "slp1": "nara",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=nara&input=slp1&output=iast"
+      },
+      "note": "Standard masculine a-stem: strip -eṇa/-āt/-eṣu to get nara.",
+      "tags": ["lookup"]
+    },
+    {
+      "id": "NC-16", "group": "lookup", "type": "lookup", "difficulty": "medium",
+      "prompt": "Look up the consonant-stem noun rājan ('king', from rājā / rājñā / rājñaḥ) in MW.",
+      "word": "rajan",
+      "iast": "rājan",
+      "answer": "874c",
+      "printRef": "874c",
+      "cdsl": {
+        "entryId": "176833",
+        "page": "874c",
+        "slp1": "rAjan",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=rAjan&input=slp1&output=iast"
+      },
+      "note": "Notice MW uses the stem rājan, not nominative rājā.",
+      "tags": ["lookup", "stems"]
+    },
+    {
+      "id": "NC-17", "group": "lookup", "type": "lookup", "difficulty": "medium",
+      "prompt": "Look up the -ṛ stem pitṛ ('father', from pitā / pituḥ / pitrā) in MW.",
+      "word": "pitr",
+      "iast": "pitṛ",
+      "answer": "626b",
+      "printRef": "626b",
+      "cdsl": {
+        "entryId": "123987",
+        "page": "626b",
+        "slp1": "pitf",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=pitf&input=slp1&output=iast"
+      },
+      "note": "In SLP1, ṛ is typed as f (pitf).",
+      "tags": ["lookup", "stems"]
+    },
+    {
+      "id": "NC-18", "group": "lookup", "type": "lookup", "difficulty": "hard",
+      "prompt": "Look up the 1st-person pronoun stem asmad (covering aham, mām, mama, asmākam) in MW.",
+      "word": "asmad",
+      "iast": "asmad",
+      "answer": "123b",
+      "printRef": "123b",
+      "cdsl": {
+        "entryId": "21500",
+        "page": "123b",
+        "slp1": "asmad",
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/listview.php?dict=mw&key=asmad&input=slp1&output=iast"
+      },
+      "note": "MW files personal pronouns under asmad (1st) and yuṣmad (2nd).",
+      "tags": ["lookup", "pronouns"]
+    }
+  ]
+}

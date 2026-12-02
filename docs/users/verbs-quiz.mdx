@@ -1,0 +1,36 @@
+---
+id: verbs-quiz
+title: Verbs & conjugation (quiz)
+description: "Practice Sanskrit verbs for dictionary lookup — dhātus, the ten gaṇas, lakāras, upasargas, and tracing inflected forms back to their Monier-Williams root. 18 self-check questions."
+sidebar_label: Verbs quiz
+---
+_Created: 02-12-2026 · Last updated: 02-12-2026_
+
+
+import Quiz from '@site/src/components/Quiz';
+import data from '@site/src/data/verbs-quiz.json';
+
+# Verbs & conjugation (quiz)
+
+Sanskrit dictionaries file verbs under their **bare root (*dhātu*)**, not under conjugated
+forms — so *bhavati*, *agacchat*, or *cakāra* will not appear as headwords on their own.
+Recognizing the **class sign (*vikaraṇa*)**, **tense marker (*lakāra*)**, and **prefixes
+(*upasargas*)** is the move that gets you back to the dictionary entry. These 18 questions drill
+those patterns, grounded in Lessons 5–9 of Charles Wikner's *A Practical Sanskrit Introductory*
+and the [Reading Monier-Williams](reading-monier-williams.mdx) guide.
+
+## Basics & dhātus
+
+<Quiz data={data} group="basics" title="Quiz · dhātus and voice" />
+
+## The 10 gaṇas & tenses (lakāras)
+
+<Quiz data={data} group="classes" title="Quiz · verb classes and tenses" />
+
+## Prefixes (upasargas) & participles
+
+<Quiz data={data} group="prefixes" title="Quiz · upasargas, participles, and passive" />
+
+## Dictionary lookup
+
+<Quiz data={data} group="lookup" title="Quiz · trace inflected verbs to MW" />

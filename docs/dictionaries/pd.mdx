@@ -1,10 +1,10 @@
 ---
 id: pd
 title: Deccan Encyclopedic Dictionary (PD)
-description: "Guide to the Deccan College Encyclopedic Dictionary of Sanskrit on Historical Principles (PD) — the monumental ongoing Poona dictionary, catalogued on CDSL but without online text."
+description: "Guide to the Deccan College Encyclopedic Dictionary of Sanskrit on Historical Principles (PD) — the monumental ongoing Poona dictionary, with Cologne PDScan 2020 machine-readable text and empirical canon/sense-order measurements."
 sidebar_label: Deccan Dictionary (PD)
 ---
-_Created: 25-06-2026 · Last updated: 06-11-2026_
+_Created: 25-06-2026 · Last updated: 02-12-2026_
 
 
 import {DictAbbreviations} from '@site/src/components/Abbreviations';
@@ -13,55 +13,81 @@ import catalog from '@site/src/data/dictionaries.json';
 # *An Encyclopedic Dictionary of Sanskrit on Historical Principles* (`PD`)
 
 `PD` is the **Deccan College *Encyclopedic Dictionary of Sanskrit on Historical Principles***
-(Poona, from 1976; gen. eds. A. M. Ghatage, later V. P. Bhatta) — the most ambitious Sanskrit
-dictionary project ever undertaken. Modelled on the *Oxford English Dictionary*, it treats each
-word **"on historical principles"**: senses arranged chronologically and documented with **dated
-textual citations**, drawn from a vast purpose-built citation corpus. It is published in
-**fascicles** and remains **in progress** (it has so far covered only the early alphabet across
-thousands of pages).
+(Poona — founded **1948** under S. M. Katre, General Editor 1948–1972; later A. M. Ghatage and
+V. P. Bhatta) — the most ambitious Sanskrit dictionary project ever undertaken. Built on a
+scriptorium of roughly **10 million citation slips** ("over one crore") and modelled on the
+*Oxford English Dictionary*, it treats each word **"on historical principles"**: senses arranged
+chronologically and documented with **dated textual citations**. Publication in **fascicles**
+began in **1976** and remains **in progress** — reaching **35 fascicle-volumes / 6,056 pages by
+2019** (through *abhigamyamānaparadārādi*, still within letter *a-*).
 
-:::note Catalogued, but not online here
-On CDSL, `PD` is **listed in the catalog only** — there is **no digital text, no display, and
-no download** for it (unlike the other dictionaries in this guide, it has no `csl-orig` source).
-This page therefore describes it rather than quoting a sample entry. For the work itself, consult
-the printed/scanned volumes from the Deccan College Postgraduate and Research Institute.
+:::note Digital text on CDSL (`PDScan 2020`)
+On CDSL, `PD` has **machine-readable digital text** via Cologne's **PDScan 2020**
+([`pdtxt.zip`](https://www.sanskrit-lexicon.uni-koeln.de/scans/PDScan/2020/downloads/pdtxt.zip)
+→ `txt/pd.txt`, 55.1 MB, **107,630 `<L>` entries** across ~4,327 pages covering the 1976–2009
+fascicles from *a-* to ~*apaca-*) alongside scanned volume PDFs (`PDScanpdf/`). However, it is
+**not** wired into the standard `csl-orig` v02 / Basic web-display pipeline, so this guide
+describes it and links to the empirical measurements rather than embedding a live Basic display
+capture.
 :::
 
 ## At a glance
 
 | | |
 |---|---|
-| **Code** | `PD` (no GitHub repo; catalogued only) |
+| **Code** | `PD` (no `csl-orig` v02 display repo; `PDScan 2020` bulk text) |
 | **Full title** | *An Encyclopedic Dictionary of Sanskrit on Historical Principles* |
-| **General editors** | A. M. Ghatage; V. P. Bhatta (Deccan College, Poona) |
-| **Year / size** | from 1976 (ongoing) · ~**4328** pages so far |
+| **General editors** | S. M. Katre (1948–1972); A. M. Ghatage; V. P. Bhatta (Deccan College, Poona) |
+| **Year / size** | founded 1948, fascicles from 1976 · 35 vols / 6,056 pp (to 2019); **107,630 `<L>` entries** / ~4,327 pp in `PDScan 2020` |
 | **Direction** | Sanskrit → English |
-| **On CDSL** | **Catalogued only** — no online display, download, or `csl-orig` source |
+| **On CDSL** | **`PDScan 2020` machine text + PDFs** (no interactive Basic web display) |
 
 ## What makes it distinctive
 
 - **On historical principles (an "OED for Sanskrit").** Each entry traces a word's senses
-  **chronologically**, each sense backed by **dated citations** from the literature.
-- **A vast citation corpus.** Built on the largest collection of excerpted Sanskrit passages
-  assembled for lexicography.
+  **chronologically**, each sense backed by **dated citations** from the literature. (For an
+  empirical test of whether PD's sense ordering is historically distinctive compared to PWG, see
+  [Does PWG order its senses chronologically?](pwg-sense-order.mdx).)
+- **A vast citation corpus.** Built on ~10 million excerpted slips from the largest collection of
+  Sanskrit passages assembled for lexicography.
 - **Monumental and ongoing.** Decades in the making, published fascicle by fascicle; still
-  incomplete, with extraordinary depth within its range.
+  within letter *a-*, with extraordinary depth (median **28 entries per page**, ~380–390 characters
+  per entry in `PDScan 2020`).
+
+## Empirical studies (A68 / `csl-atlas`)
+
+The `PDScan 2020` machine text (107,630 entries, letter *a-*) is the basis for a series of
+reproducible measurements in `csl-atlas` (supporting the A68 study *Drinking the Ocean with a
+Spoon: Fifty Years of the Poona Dictionary*):
+
+- **Sense order:** [PD sense-order report](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/reports/PD_SENSE_ORDER_2026.md)
+  and our [PWG vs. PD sense-order comparison](pwg-sense-order.mdx) (τ = +0.32 for PD vs. higher
+  in PWG, withdrawing the claim that PD's sense ordering is distinctive).
+- **Citation order:** [PD citation-order report](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/reports/PD_CITATION_ORDER_FULL_2026.md)
+  (order of quotations inside a sense).
+- **Corpus representativeness:** [DCS coverage of PD's cited canon](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/reports/PD_DCS_CORPUS_COVERAGE_2026.md)
+  (DCS covers 25.2 % of PD's citation occurrences and 8.0 % of its ~1,476 declared AOB works,
+  while 77.9 % of DCS's own text mass is PD-cited).
+- **Page economics:** [PD vs. PWG vs. OED page economics](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/reports/PD_PAGE_ECONOMICS_2026.md)
+  (median 28 entries/page in both PD and PWG vs. 20 in OED).
+- **Edition availability:** [PD edition availability by citation mass](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/reports/PD_EDITION_AVAILABILITY_C1_2026-10-29.md)
+  (at least 45.11 % of 419,890 attestations sit on works with positively verified machine-readable
+  text in DCS, GRETIL, or Archive.org).
 
 ## When to use it
 
-Reach for `PD` (in print) when you want the **fullest historical documentation** of a word that
-falls within its published range — far more citations and sense-history than a one-volume
-dictionary gives. For everyday lookup on this site, use Monier-Williams (MW),
-Apte (AP90), or Böhtlingk-Roth (PWG).
-
+Reach for `PD` (`PDScan 2020` or print) when you want the **fullest historical documentation**
+of a word starting with *a-* (through *apaca-* in the machine text, *abhigamyamānaparadārādi* in
+print) — far more citations and sense-history than a one-volume dictionary gives. For everyday
+lookup across the full alphabet, use Monier-Williams ([MW](mw.mdx)), Apte ([AP90](ap90.mdx)), or
+Böhtlingk–Roth ([PWG](pwg.mdx)).
 
 ## Headword key conventions
 
-:::note No digital text on CDSL
-PD has **no `csl-orig` source and no online display** — headword key conventions cannot be verified from the digital data. The conventions below describe the printed work.
-:::
-
-Headwords are in **IAST**, and entries are organized on the **Oxford English Dictionary** model: the primary key is the SLP1/IAST stem; senses are ordered **chronologically** (oldest first), each backed by a dated citation from the purpose-built Deccan College corpus.
+In `PDScan 2020` (`txt/pd.txt`), entries use `<L>` record IDs, `<div n="lb">` line-break markers,
+and **IAST** headwords (with plain-text citation sigla rather than `<ls>` tags); senses are
+ordered **chronologically** (oldest first), each backed by dated citations from the Deccan College
+corpus.
 
 ## Abbreviations
 
@@ -69,5 +95,6 @@ Headwords are in **IAST**, and entries are organized on the **Oxford English Dic
 
 ## See also
 
-- Monier-Williams (MW) · Apte (AP90) · Böhtlingk-Roth (PWG) — the dictionaries with full online text here
-- The full **catalog** of all {catalog.totalRows} catalogued dictionaries
+- [Monier-Williams (MW)](mw.mdx) · [Apte (AP90)](ap90.mdx) · [Böhtlingk–Roth (PWG)](pwg.mdx) — the dictionaries with full online display here
+- [Does PWG order its senses chronologically?](pwg-sense-order.mdx) — the empirical sense-order comparison against PD
+- The full [catalog](catalog.mdx) of all {catalog.totalRows} catalogued dictionaries

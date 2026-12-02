@@ -22,6 +22,7 @@ const sidebars = {
         'users/samasa-quiz',
         'users/verbs-quiz',
         'users/cases-quiz',
+        'users/chandas-quiz',
         'users/reading-monier-williams',
         'users/reading-pwg',
         'users/reading-pw',

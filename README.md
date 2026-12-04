@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21319331.svg)](https://doi.org/10.5281/zenodo.21319331)
 
-_Created: 13-06-2026 · Last updated: 11-07-2026_
+_Created: 13-06-2026 · Last updated: 04-12-2026_
 
 [![Deploy to GitHub Pages](https://github.com/sanskrit-lexicon/csl-guides/actions/workflows/deploy.yml/badge.svg)](https://github.com/sanskrit-lexicon/csl-guides/actions/workflows/deploy.yml)
 
@@ -125,16 +125,24 @@ Unresolved facts are flagged inline with `:::note` admonitions rather than guess
 
 ## License
 
-The entire repository — guide content
+The guide itself — documentation content
 ([`docs/`](https://github.com/sanskrit-lexicon/csl-guides/tree/main/docs),
 [`blog/`](https://github.com/sanskrit-lexicon/csl-guides/tree/main/blog)), images
 ([`static/`](https://github.com/sanskrit-lexicon/csl-guides/tree/main/static)), and the site
 code ([`src/`](https://github.com/sanskrit-lexicon/csl-guides/tree/main/src),
 [`scripts/`](https://github.com/sanskrit-lexicon/csl-guides/tree/main/scripts),
 configuration) — is licensed under
-[CC BY-SA 4.0](https://github.com/sanskrit-lexicon/csl-guides/blob/main/LICENSE), matching the
-Cologne Digital Sanskrit Dictionaries data license. Screenshots of the live site and any quoted
-dictionary text remain subject to the CDSL data terms (also CC BY-SA 4.0); reuse must preserve
-attribution and share-alike.
+[CC BY-SA 4.0](https://github.com/sanskrit-lexicon/csl-guides/blob/main/LICENSE).
+
+That license **does not cover dictionary data**. The dictionaries live in the separate
+[`csl-orig`](https://github.com/sanskrit-lexicon/csl-orig) repository, and each dictionary's
+license, attribution and citation terms are stated in its own header file,
+`csl-orig/v02/<code>/<code>header.xml` — for example
+[`v02/mw/mwheader.xml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/v02/mw/mwheader.xml)
+for Monier-Williams. Those terms vary from dictionary to dictionary, are not necessarily
+CC BY-SA 4.0, and may change; nothing in this repository's license grants rights to the
+data beyond what that header file states. Screenshots of the live site and any quoted
+dictionary text remain subject to the terms in the relevant dictionary's header file;
+reuse must preserve whatever attribution and share-alike conditions that file states.
 
 _Dr. Mārcis Gasūns_

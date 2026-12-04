@@ -1,3 +1,41 @@
+csl-guides — LICENSE NOTICE: what this license covers
+=====================================================
+
+This repository contains two kinds of material, and they are licensed
+differently.
+
+1. THE GUIDE ITSELF is covered by this license. The documentation content of
+   this repository (docs/, blog/), its images (static/), and its site code
+   (src/, scripts/, and configuration) are licensed under the Creative Commons
+   Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0). The full
+   legal code follows below and governs only that material.
+
+2. DICTIONARY DATA IS NOT COVERED BY THIS LICENSE. This repository does not
+   contain the dictionaries themselves; the dictionary data lives in the
+   separate csl-orig repository (https://github.com/sanskrit-lexicon/csl-orig).
+   The license, attribution and citation terms of each individual dictionary
+   are stated in that dictionary's own header file:
+
+       csl-orig/v02/<code>/<code>header.xml
+
+   where <code> is the dictionary code — the abbreviation used for that
+   dictionary throughout CDSL and in this guide. For example:
+
+       csl-orig/v02/mw/mwheader.xml     Monier-Williams
+       csl-orig/v02/pw/pwheader.xml     Böhtlingk, Petersburg Wörterbuch
+       csl-orig/v02/ap90/ap90header.xml Apte 1890
+
+   Those per-dictionary terms vary from dictionary to dictionary, are not
+   necessarily CC BY-SA 4.0, and may change over time. Before reusing any
+   dictionary data, read the header file of that dictionary. Nothing in this
+   LICENSE grants rights to dictionary data beyond the terms stated in that
+   file.
+
+Questions about a specific dictionary's terms should be addressed to the
+rights holder named in its header file.
+
+=======================================================================
+
 Attribution-ShareAlike 4.0 International
 
 =======================================================================

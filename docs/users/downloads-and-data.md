@@ -1,15 +1,19 @@
 ---
 id: downloads-and-data
 title: Downloads & Data
-description: "How to download CDSL dictionaries as open data (CC BY-SA 4.0) from their GitHub repositories, and how to cite them."
+description: "How to download CDSL dictionaries and how to cite them, with each dictionary's license terms stated in its own csl-orig header file."
 sidebar_label: Downloads & Data
 ---
-_Created: 13-06-2026 · Last updated: 05-09-2026_
+_Created: 13-06-2026 · Last updated: 04-12-2026_
 
 # Downloads & Data
 
-Every dictionary is downloadable. CDSL is open data — the per-dictionary GitHub repos
-carry a **CC BY-SA 4.0** license. See
+Every dictionary is downloadable. CDSL is open data, but the license is **per
+dictionary**: each dictionary's terms are stated in its own header file,
+`csl-orig/v02/<code>/<code>header.xml` (for example
+[`v02/mw/mwheader.xml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/v02/mw/mwheader.xml)
+for Monier-Williams), and they vary from dictionary to dictionary (and may change),
+so check that file before reuse. See
 Abbreviations & Citations for the official
 citation and acknowledgment wording.
 

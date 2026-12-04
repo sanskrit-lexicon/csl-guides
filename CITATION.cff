@@ -2,10 +2,16 @@ cff-version: 1.2.0
 type: software
 title: "csl-guides — Cologne Digital Sanskrit Dictionaries: user, contributor, and developer guides"
 message: >
-  If you use these guides as documentation, cite this repository. If you use
-  the dictionary data the guides describe, cite the CDSL corpus umbrella DOI
-  10.5281/zenodo.21319331 (concept DOI of the csl-sqlite release corpus); an
-  individual dictionary is cited by its own Zenodo concept DOI, listed at
+  This CITATION.cff describes the csl-guides documentation site only. Its
+  license, CC-BY-SA-4.0, covers the guide text, images and site code; it does
+  not cover dictionary data. If you use these guides as documentation, cite
+  this repository. If you use the dictionary data the guides describe, the
+  license and citation terms of each dictionary are stated in that
+  dictionary's own header file, csl-orig/v02/<code>/<code>header.xml (for
+  example v02/mw/mwheader.xml); those terms vary from dictionary to dictionary
+  and are not necessarily CC-BY-SA-4.0. For a corpus-level data citation use
+  the CDSL umbrella DOI 10.5281/zenodo.21319331; an individual dictionary is
+  cited by its own Zenodo concept DOI, listed at
   https://sanskrit-lexicon.github.io/cite.html.
 license: CC-BY-SA-4.0
 repository-code: https://github.com/sanskrit-lexicon/csl-guides
@@ -16,8 +22,14 @@ abstract: >
   Documentation site for the Cologne Digital Sanskrit Dictionaries (CDSL):
   end-user guides, the 43-dictionary catalog with deep pages, tools
   (transliteration, quizzes, multi-dictionary comparison), the correction
-  workflow, and the developer guide. Content: CC-BY-SA-4.0. The CDSL
-  dictionary data itself is a separate, independently DOI'd artefact.
+  workflow, and the developer guide. Content: CC-BY-SA-4.0, and that license
+  covers this site's guides, images and code only. The CDSL dictionary data
+  itself is a separate, independently DOI'd artefact: it is not distributed
+  here, and each dictionary's license, attribution and citation terms are
+  stated in its own header file, csl-orig/v02/<code>/<code>header.xml, where
+  <code> is the dictionary code (for example v02/mw/mwheader.xml). Those terms
+  vary from dictionary to dictionary and may change over time, so always read
+  the header file of the dictionary you reuse.
 authors:
   - family-names: "Gasūns"
     given-names: "Mārcis"
@@ -32,6 +44,6 @@ keywords:
   - digital humanities
   - documentation
 identifiers:
-  - identifier: "10.5281/zenodo.21319331"
-    type: "doi"
-    description: "CDSL corpus umbrella DOI (csl-sqlite release corpus; cite this for the dictionary data, not for these guides)"
+  - type: "doi"
+    value: "10.5281/zenodo.21319331"
+    description: "CDSL corpus umbrella DOI (csl-sqlite release corpus; cite this for the dictionary data, not for these guides; per-dictionary license and citation terms are in csl-orig/v02/<code>/<code>header.xml)"

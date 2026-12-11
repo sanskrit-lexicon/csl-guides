@@ -31,6 +31,8 @@ jobs:
       # checks for one consistent ordering.
       - name: Check docs best practices
         run: npm run check:best-practices
+      - name: Check CLAUDE.md invariants
+        run: npm run check:invariants
       # The home page's "Latest from our changelog" widget reads
       # src/data/changelog-feed.json, a pure parse of this repo's own
       # CHANGELOG.md — sibling-free and deterministic, so it joins the cheap

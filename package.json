@@ -28,6 +28,8 @@
     "build:changelog-feed": "node scripts/build-changelog-feed.mjs",
     "check:changelog-feed": "node scripts/build-changelog-feed.mjs --check",
     "check:og-description": "node scripts/og-description-census.mjs",
+    "check:schema-org": "node scripts/check-schema-org.mjs --build build",
+    "selftest:schema-org": "node scripts/check-schema-org.mjs --selftest",
     "check:og-cards": "node scripts/check-og-cards.mjs",
     "selftest:og-cards": "node scripts/check-og-cards.mjs --selftest",
     "verify:atlas-viz": "node scripts/verify-atlas-viz.mjs",

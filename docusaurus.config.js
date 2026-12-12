@@ -4,17 +4,18 @@
 
 import {themes as prismThemes} from 'prism-react-renderer';
 import remarkRstTable from './src/remark/rstTable.mjs';
+import {SITE_URL, BASE_URL, TAGLINE, schemaOrgScript} from './src/schema-org.mjs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Cologne Digital Sanskrit Dictionaries',
-  tagline: 'User, contributor, and developer guides for sanskrit-lexicon.uni-koeln.de',
+  tagline: TAGLINE,
   favicon: 'img/logo.svg',
 
   // Production URL and base path. Project site under the org:
   //   https://sanskrit-lexicon.github.io/csl-guides/
-  url: 'https://sanskrit-lexicon.github.io',
-  baseUrl: '/csl-guides/',
+  url: SITE_URL,
+  baseUrl: BASE_URL,
 
   // GitHub Pages deployment config.
   organizationName: 'sanskrit-lexicon',
@@ -23,6 +24,19 @@ const config = {
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
+
+  // P0 schema.org entity spine — one connected @graph on EVERY page.
+  // Canonical recipe: Uprava/SEO_STRUCTURED_DATA_PLAYBOOK.md §2, §5, §11.
+  // Only verified identifiers: the GitHub org is already in the navbar; the
+  // live CDSL site is the organization url. Never invent sameAs (§2.1).
+  // SearchAction points at the real local-search route (?q=), not a guess.
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: schemaOrgScript(),
+    },
+  ],
 
   markdown: {
     mermaid: true,

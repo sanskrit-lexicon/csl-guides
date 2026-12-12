@@ -73,6 +73,13 @@ jobs:
         run: npm run check:pref-legend
       - name: Build site
         run: npm run build
+      # P0 schema.org entity spine (playbook §2/§6): every built page must carry
+      # one well-formed Organization + WebSite/SearchAction @graph. The selftest
+      # injects regressions so a gate that stops refusing can never go green.
+      - name: Check P0 schema.org spine on every built page
+        run: npm run check:schema-org
+      - name: Selftest the schema.org gate (negative controls must fire)
+        run: npm run selftest:schema-org
       # H7903 acceptance gate: every built page - including the ones Docusaurus
       # generates from plugin data (blog tag pages, search) plus 404 and the
       # static newsletter redirect - must carry one non-empty og:description and

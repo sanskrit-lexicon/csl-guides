@@ -1,6 +1,6 @@
 # Pref abbr × body cross-check outputs
 
-_Created: 23-07-2026 · Last updated: 05-09-2026_
+_Created: 23-07-2026 · Last updated: 13-12-2026_
 
 Outputs from [`pref_abbr_crosscheck.py`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/pref_abbr_crosscheck.py), the H1560 residual classifier [`pref_only_decompose.py`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/pref_only_decompose.py), the H1591 legend store emit [`pref_legend_emit.py`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/pref_legend_emit.py), and the H1592 UC-8 fold registry (parent: [`../pref_fold_table.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/pref_fold_table.json)).
 
@@ -14,6 +14,7 @@ Outputs from [`pref_abbr_crosscheck.py`](https://github.com/sanskrit-lexicon/csl
 | [PWG_PW_pref_only_decompose.md](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/out/PWG_PW_pref_only_decompose.md) | **H1560 rollup** — typed residual for PWG+PW |
 | `{pwg,pw}_pref_only_decompose.{md,tsv}` | Top-50 classified `pref_only` samples |
 | [`pwg_legend.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/out/pwg_legend.json) · [`pw_legend.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/out/pw_legend.json) | **H1591 UC-3** structured legend store (pilot) |
+| [`pwg_legend_anchors.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/out/pwg_legend_anchors.json) | **H8899 / H6** re-anchored map, vendored byte-identical from PWG [`prefaces/legend_anchors.json`](https://github.com/sanskrit-lexicon/PWG/blob/main/prefaces/legend_anchors.json) (394/395 keys anchored; `Yaj. V.` unresolvable) — the `sources` input of the legend emit; PWG owns it and its `reanchor_legend.py --check` gate keeps it current |
 | Site feed | [`../../src/data/pref-legends.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/src/data/pref-legends.json) via `npm run build:pref-legends` (**H1593 UC-1** Abbreviations UI) |
 | Schema | [`../legend.schema.json`](https://github.com/sanskrit-lexicon/csl-guides/blob/main/scripts/legend.schema.json) · parity: `python scripts/pref_legend_parity.py --check` |
 | `{pwg,pw}_pref_key_body_align_changes.{md,tsv}` | Align change logs (source for fold-table examples) |
@@ -33,6 +34,8 @@ python scripts/pref_only_decompose.py --all
 python scripts/pref_key_body_align.py --self-check
 python scripts/pref_key_body_align.py --dict PWG --apply
 python scripts/pref_key_body_align.py --dict PW --apply
+# sync the PWG-owned anchor map first (byte-identical; PWG prefaces/reanchor_legend.py --check gates it there)
+cp ../PWG/prefaces/legend_anchors.json scripts/out/pwg_legend_anchors.json
 python scripts/pref_legend_emit.py --dict PWG --dict PW
 python scripts/pref_legend_parity.py --check
 # or: npm run check:pref-legend

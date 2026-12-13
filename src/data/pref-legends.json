@@ -24,7 +24,7 @@
         "crosscheck_tsv": "scripts/out/pwg_pref_abbr_crosscheck.tsv",
         "decompose_tsv": "scripts/out/pwg_pref_only_decompose.tsv",
         "pwg_legend_anchors": "scripts/out/pwg_legend_anchors.json",
-        "pwg_legend_anchors_unresolvable": "Yaj. V."
+        "pwg_legend_anchors_unresolvable": ""
       },
       "n": 395,
       "rows": [
@@ -3985,7 +3985,7 @@
           "residual_class": null,
           "work_id": "prov:PWG:Yaj._V.",
           "review_required": true,
-          "sources": "pwgpref09.md:11",
+          "sources": "pwgpref09.md:15",
           "fold_applied": null
         },
         {

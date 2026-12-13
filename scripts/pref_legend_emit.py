@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import re
 import sys
 from datetime import date
@@ -30,6 +31,45 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 DEFAULT_OUT = HERE / "out"
 PILOT_DICTS = ("PWG", "PW")
+
+# PWG owns the re-anchored legend map (prefaces/legend_anchors.json, H8899):
+# key -> {file, line, match}. A byte-identical copy is vendored at
+# scripts/out/pwg_legend_anchors.json so the emit stays reproducible on a box
+# with no PWG checkout; when present, PWG rows take their `sources` from it
+# instead of the crosscheck TSV's stale 24-07-2026 line numbers.
+_PWG_ANCHORS_REL = Path("PWG") / "prefaces" / "legend_anchors.json"
+VENDORED_ANCHORS = DEFAULT_OUT / "pwg_legend_anchors.json"
+ANCHORS_CANDIDATES = (
+    os.environ.get("PWG_LEGEND_ANCHORS"),
+    str(VENDORED_ANCHORS),
+    str(REPO.parent / _PWG_ANCHORS_REL),
+    str(Path.home() / "Documents" / "GitHub" / _PWG_ANCHORS_REL),
+)
+
+
+def default_anchors_path() -> Path | None:
+    """First existing PWG legend anchor map, or None (emit stays as before)."""
+    for cand in ANCHORS_CANDIDATES:
+        if cand and Path(cand).is_file():
+            return Path(cand)
+    return None
+
+
+def load_pwg_anchors(path: Path) -> tuple[dict[str, str], list[str]]:
+    """Return ({key: "file:line"}, [unresolvable keys]) from the PWG map."""
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    anchors: dict[str, str] = {}
+    for key, rec in (payload.get("anchors") or {}).items():
+        fname = (rec or {}).get("file") or ""
+        line = (rec or {}).get("line")
+        if fname and isinstance(line, int):
+            anchors[key] = f"{fname}:{line}"
+    unresolvable = [
+        str(u.get("key"))
+        for u in (payload.get("unresolvable") or [])
+        if (u or {}).get("key")
+    ]
+    return anchors, unresolvable
 
 # Heuristic class signals (legend rows are mostly works for PWG/PW).
 RE_GRAMMAR_EXP = re.compile(
@@ -103,6 +143,7 @@ def row_to_legend(
     dict_code: str,
     cross: dict[str, str],
     residual: dict[str, str],
+    anchors: dict[str, str] | None = None,
 ) -> dict:
     key = (cross.get("key_norm") or cross.get("key_raw") or "").strip()
     expansion = (cross.get("expansion") or "").strip()
@@ -112,6 +153,8 @@ def row_to_legend(
     except ValueError:
         body_count = 0
     sources = (cross.get("sources") or "").strip()
+    if anchors and key in anchors:
+        sources = anchors[key]
     cls = classify_row(key, expansion)
 
     residual_class = None
@@ -149,6 +192,7 @@ def emit_dict(
     *,
     crosscheck_tsv: Path | None = None,
     decompose_tsv: Path | None = None,
+    anchors_path: Path | None = None,
 ) -> dict:
     code = dict_code.upper()
     stem = code.lower()
@@ -160,9 +204,14 @@ def emit_dict(
             f"(run: python scripts/pref_abbr_crosscheck.py --dict {code} --out-dir {out_dir})"
         )
 
+    anchors: dict[str, str] = {}
+    unresolvable: list[str] = []
+    if code == "PWG" and anchors_path is not None and Path(anchors_path).is_file():
+        anchors, unresolvable = load_pwg_anchors(Path(anchors_path))
+
     residual = load_residual_map(decomp_path if decomp_path.is_file() else None)
     cross_rows = load_tsv(cross_path)
-    legend_rows = [row_to_legend(code, r, residual) for r in cross_rows if (r.get("key_norm") or r.get("key_raw") or "").strip()]
+    legend_rows = [row_to_legend(code, r, residual, anchors) for r in cross_rows if (r.get("key_norm") or r.get("key_raw") or "").strip()]
 
     # Stable order: key
     legend_rows.sort(key=lambda r: r["key"])
@@ -173,6 +222,8 @@ def emit_dict(
         "source": {
             "crosscheck_tsv": _rel(cross_path),
             "decompose_tsv": _rel(decomp_path) if decomp_path.is_file() else "",
+            "pwg_legend_anchors": _provenance(Path(anchors_path)) if anchors else "",
+            "pwg_legend_anchors_unresolvable": ", ".join(unresolvable) if unresolvable else "",
         },
         "n": len(legend_rows),
         "rows": legend_rows,
@@ -207,6 +258,15 @@ def _rel(path: Path) -> str:
         return str(path).replace("\\", "/")
 
 
+def _provenance(path: Path) -> str:
+    """Portable provenance: repo-relative inside the repo, else a stable label
+    (never an absolute machine path in a committed artifact)."""
+    try:
+        return str(path.resolve().relative_to(REPO.resolve())).replace("\\", "/")
+    except ValueError:
+        return f"external:{path.name}"
+
+
 def emit_combined(payloads: list[dict], out_dir: Path) -> Path:
     """Optional combined feed: {dicts: {PWG: …, PW: …}, n_total}."""
     by_dict = {p["dict"]: p for p in payloads}
@@ -228,6 +288,7 @@ def emit_combined(payloads: list[dict], out_dir: Path) -> Path:
 def self_check() -> int:
     sample_cross = HERE / "_selfcheck_legend_cross.tsv"
     sample_decomp = HERE / "_selfcheck_legend_decomp.tsv"
+    sample_anchors = HERE / "_selfcheck_legend_anchors.json"
     out = HERE / "_selfcheck_legend_out"
     try:
         sample_cross.write_text(
@@ -242,12 +303,22 @@ def self_check() -> int:
             "PWG\tRareWork.\trare\thigh\t\t0\t0\tSome rare MS work.\tpwgpref07.md:11\texpansion_rare_signal\n",
             encoding="utf-8",
         )
+        sample_anchors.write_text(
+            json.dumps(
+                {
+                    "anchors": {"AK.": {"file": "pwgpref07.md", "line": 42, "match": "exact"}},
+                    "unresolvable": [{"key": "RareWork.", "reason": "missing_key"}],
+                }
+            ),
+            encoding="utf-8",
+        )
         out.mkdir(parents=True, exist_ok=True)
         payload = emit_dict(
             "PWG",
             out,
             crosscheck_tsv=sample_cross,
             decompose_tsv=sample_decomp,
+            anchors_path=sample_anchors,
         )
         assert payload["n"] == 3, payload["n"]
         by = {r["key"]: r for r in payload["rows"]}
@@ -258,6 +329,14 @@ def self_check() -> int:
         assert by["AK."]["residual_class"] is None
         assert by["RareWork."]["residual_class"] == "rare"
         assert by["a."]["class"] == "grammar", by["a."]
+        # PWG anchor map: anchored key overrides the stale crosscheck source,
+        # unresolvable key keeps it (never a silent drop).
+        assert by["AK."]["sources"] == "pwgpref07.md:42", by["AK."]
+        assert by["RareWork."]["sources"] == "pwgpref07.md:11", by["RareWork."]
+        assert payload["source"]["pwg_legend_anchors"].endswith(
+            "_selfcheck_legend_anchors.json"
+        ), payload["source"]
+        assert payload["source"]["pwg_legend_anchors_unresolvable"] == "RareWork.", payload["source"]
         assert by["a."]["work_id"] is None
         # schema fields present
         for r in payload["rows"]:
@@ -279,6 +358,7 @@ def self_check() -> int:
     finally:
         sample_cross.unlink(missing_ok=True)
         sample_decomp.unlink(missing_ok=True)
+        sample_anchors.unlink(missing_ok=True)
         legend = out / "pwg_legend.json"
         if legend.is_file():
             legend.unlink()
@@ -305,19 +385,31 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Also write pref_legends_combined.json",
     )
+    ap.add_argument(
+        "--pwg-anchors",
+        type=Path,
+        default=None,
+        help=(
+            "PWG prefaces/legend_anchors.json (re-anchored map, H8899). "
+            "Default: $PWG_LEGEND_ANCHORS, then ../PWG/prefaces/legend_anchors.json, "
+            "then ~/Documents/GitHub/PWG/prefaces/legend_anchors.json. "
+            "Absent map = emit unchanged."
+        ),
+    )
     ap.add_argument("--self-check", action="store_true")
     args = ap.parse_args(argv)
 
     if args.self_check:
         return self_check()
 
+    anchors_path = args.pwg_anchors or default_anchors_path()
     codes = [c.upper() for c in (args.dicts or list(PILOT_DICTS))]
     out_dir = Path(args.out_dir)
     payloads: list[dict] = []
     errors = 0
     for code in codes:
         try:
-            payloads.append(emit_dict(code, out_dir))
+            payloads.append(emit_dict(code, out_dir, anchors_path=anchors_path))
         except FileNotFoundError as exc:
             print(f"ERROR {code}: {exc}", flush=True)
             errors += 1

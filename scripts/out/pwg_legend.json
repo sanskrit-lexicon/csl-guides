@@ -1,9 +1,11 @@
 {
   "dict": "PWG",
-  "generated": "2026-07-24",
+  "generated": "2026-12-13",
   "source": {
     "crosscheck_tsv": "scripts/out/pwg_pref_abbr_crosscheck.tsv",
-    "decompose_tsv": "scripts/out/pwg_pref_only_decompose.tsv"
+    "decompose_tsv": "scripts/out/pwg_pref_only_decompose.tsv",
+    "pwg_legend_anchors": "scripts/out/pwg_legend_anchors.json",
+    "pwg_legend_anchors_unresolvable": "Yaj. V."
   },
   "n": 395,
   "rows": [
@@ -16,7 +18,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:A_Dict._Beng._and_S.",
       "review_required": true,
-      "sources": "pwgpref07.md:16",
+      "sources": "pwgpref07.md:18",
       "fold_applied": null
     },
     {
@@ -28,7 +30,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:AK.",
       "review_required": true,
-      "sources": "pwgpref07.md:21",
+      "sources": "pwgpref07.md:23",
       "fold_applied": null
     },
     {
@@ -40,7 +42,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:AV.",
       "review_required": true,
-      "sources": "pwgpref07.md:37",
+      "sources": "pwgpref07.md:39",
       "fold_applied": null
     },
     {
@@ -52,7 +54,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:AV._Anukr.",
       "review_required": true,
-      "sources": "pwgpref07.md:39",
+      "sources": "pwgpref07.md:41",
       "fold_applied": null
     },
     {
@@ -64,7 +66,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:AV._Pari_.",
       "review_required": true,
-      "sources": "pwgpref07.md:42",
+      "sources": "pwgpref07.md:44",
       "fold_applied": null
     },
     {
@@ -76,7 +78,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:AV._Pr_t.",
       "review_required": true,
-      "sources": "pwgpref07.md:43",
+      "sources": "pwgpref07.md:45",
       "fold_applied": null
     },
     {
@@ -88,7 +90,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Adbh._Br.",
       "review_required": true,
-      "sources": "pwgpref07.md:14",
+      "sources": "pwgpref07.md:16",
       "fold_applied": null
     },
     {
@@ -100,7 +102,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Adbhutas.",
       "review_required": true,
-      "sources": "pwgpref07.md:15",
+      "sources": "pwgpref07.md:17",
       "fold_applied": null
     },
     {
@@ -112,7 +114,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Agnisv.",
       "review_required": true,
-      "sources": "pwgpref07.md:17",
+      "sources": "pwgpref07.md:19",
       "fold_applied": null
     },
     {
@@ -124,7 +126,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ait._Br.",
       "review_required": true,
-      "sources": "pwgpref07.md:19",
+      "sources": "pwgpref07.md:21",
       "fold_applied": null
     },
     {
@@ -136,7 +138,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ait._Up.",
       "review_required": true,
-      "sources": "pwgpref07.md:20",
+      "sources": "pwgpref07.md:22",
       "fold_applied": null
     },
     {
@@ -148,7 +150,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ait._r.",
       "review_required": true,
-      "sources": "pwgpref16.md:12",
+      "sources": "pwgpref16.md:14",
       "fold_applied": null
     },
     {
@@ -160,7 +162,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Amar.",
       "review_required": true,
-      "sources": "pwgpref07.md:22",
+      "sources": "pwgpref07.md:24",
       "fold_applied": null
     },
     {
@@ -172,7 +174,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Amarad.",
       "review_required": true,
-      "sources": "pwgpref07.md:23",
+      "sources": "pwgpref07.md:25",
       "fold_applied": null
     },
     {
@@ -184,7 +186,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Am_tav._Up.",
       "review_required": true,
-      "sources": "pwgpref07.md:24",
+      "sources": "pwgpref07.md:26",
       "fold_applied": null
     },
     {
@@ -196,7 +198,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Anek_rthadhv.",
       "review_required": true,
-      "sources": "pwgpref07.md:28",
+      "sources": "pwgpref07.md:30",
       "fold_applied": null
     },
     {
@@ -208,7 +210,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Anh.",
       "review_required": true,
-      "sources": "pwgpref07.md:29",
+      "sources": "pwgpref07.md:31",
       "fold_applied": null
     },
     {
@@ -220,7 +222,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Anna_bh.",
       "review_required": true,
-      "sources": "pwgpref07.md:30",
+      "sources": "pwgpref07.md:32",
       "fold_applied": null
     },
     {
@@ -232,7 +234,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Anukr.",
       "review_required": true,
-      "sources": "pwgpref07.md:31",
+      "sources": "pwgpref07.md:33",
       "fold_applied": null
     },
     {
@@ -244,7 +246,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Anup._S.",
       "review_required": true,
-      "sources": "pwgpref07.md:32",
+      "sources": "pwgpref07.md:34",
       "fold_applied": null
     },
     {
@@ -256,7 +258,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ar_.",
       "review_required": true,
-      "sources": "pwgpref07.md:34",
+      "sources": "pwgpref07.md:36",
       "fold_applied": null
     },
     {
@@ -268,7 +270,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:As._Res.",
       "review_required": true,
-      "sources": "pwgpref07.md:36",
+      "sources": "pwgpref07.md:38",
       "fold_applied": null
     },
     {
@@ -280,7 +282,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Avad._at.",
       "review_required": true,
-      "sources": "pwgpref07.md:38",
+      "sources": "pwgpref07.md:40",
       "fold_applied": null
     },
     {
@@ -292,7 +294,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Baudh.",
       "review_required": true,
-      "sources": "pwgpref16.md:13",
+      "sources": "pwgpref16.md:15",
       "fold_applied": null
     },
     {
@@ -304,7 +306,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Benf._Chr.",
       "review_required": true,
-      "sources": "pwgpref07.md:45",
+      "sources": "pwgpref07.md:47",
       "fold_applied": null
     },
     {
@@ -316,7 +318,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Benf._Gr.",
       "review_required": true,
-      "sources": "pwgpref07.md:46",
+      "sources": "pwgpref07.md:48",
       "fold_applied": null
     },
     {
@@ -328,7 +330,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Berichte_d._k._s._Ges._d._Ww.",
       "review_required": true,
-      "sources": "pwgpref16.md:14",
+      "sources": "pwgpref16.md:16",
       "fold_applied": null
     },
     {
@@ -340,7 +342,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bhag.",
       "review_required": true,
-      "sources": "pwgpref07.md:47",
+      "sources": "pwgpref07.md:49",
       "fold_applied": null
     },
     {
@@ -352,7 +354,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bhar.",
       "review_required": true,
-      "sources": "pwgpref07.md:50",
+      "sources": "pwgpref07.md:52",
       "fold_applied": null
     },
     {
@@ -364,7 +366,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bhart_.",
       "review_required": true,
-      "sources": "pwgpref07.md:51",
+      "sources": "pwgpref07.md:53",
       "fold_applied": null
     },
     {
@@ -376,7 +378,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bhav._P.",
       "review_required": true,
-      "sources": "pwgpref07.md:55",
+      "sources": "pwgpref07.md:57",
       "fold_applied": null
     },
     {
@@ -388,7 +390,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bh_g._P.",
       "review_required": true,
-      "sources": "pwgpref07.md:48",
+      "sources": "pwgpref07.md:50",
       "fold_applied": null
     },
     {
@@ -400,7 +402,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bh_nud.",
       "review_required": true,
-      "sources": "pwgpref07.md:49",
+      "sources": "pwgpref07.md:51",
       "fold_applied": null
     },
     {
@@ -412,7 +414,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bh_vapr.",
       "review_required": true,
-      "sources": "pwgpref07.md:54",
+      "sources": "pwgpref07.md:56",
       "fold_applied": null
     },
     {
@@ -424,7 +426,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bh_ripr.",
       "review_required": true,
-      "sources": "pwgpref07.md:56",
+      "sources": "pwgpref07.md:58",
       "fold_applied": null
     },
     {
@@ -436,7 +438,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Brahma-P.",
       "review_required": true,
-      "sources": "pwgpref07.md:59",
+      "sources": "pwgpref07.md:61",
       "fold_applied": null
     },
     {
@@ -448,7 +450,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Brahmav._P.",
       "review_required": true,
-      "sources": "pwgpref07.md:60",
+      "sources": "pwgpref07.md:62",
       "fold_applied": null
     },
     {
@@ -460,7 +462,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Brahmop.",
       "review_required": true,
-      "sources": "pwgpref07.md:62",
+      "sources": "pwgpref07.md:64",
       "fold_applied": null
     },
     {
@@ -472,7 +474,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Brahm_a-P.",
       "review_required": true,
-      "sources": "pwgpref07.md:58",
+      "sources": "pwgpref07.md:60",
       "fold_applied": null
     },
     {
@@ -484,7 +486,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Br_hman.",
       "review_required": true,
-      "sources": "pwgpref07.md:57",
+      "sources": "pwgpref07.md:59",
       "fold_applied": null
     },
     {
@@ -496,7 +498,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Bull._hist.-phil.",
       "review_required": true,
-      "sources": "pwgpref07.md:67",
+      "sources": "pwgpref07.md:69",
       "fold_applied": null
     },
     {
@@ -508,7 +510,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Burn._Intr.",
       "review_required": true,
-      "sources": "pwgpref07.md:68",
+      "sources": "pwgpref07.md:70",
       "fold_applied": null
     },
     {
@@ -520,7 +522,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Burn._Lot._de_la_b._l.",
       "review_required": true,
-      "sources": "pwgpref07.md:69",
+      "sources": "pwgpref07.md:71",
       "fold_applied": null
     },
     {
@@ -532,7 +534,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_lab.",
       "review_required": true,
-      "sources": "pwgpref07.md:44",
+      "sources": "pwgpref07.md:46",
       "fold_applied": null
     },
     {
@@ -544,7 +546,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_h._Dev.",
       "review_required": true,
-      "sources": "pwgpref07.md:66",
+      "sources": "pwgpref07.md:68",
       "fold_applied": null
     },
     {
@@ -556,7 +558,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_h._r._Up.",
       "review_required": true,
-      "sources": "pwgpref07.md:63",
+      "sources": "pwgpref07.md:65",
       "fold_applied": null
     },
     {
@@ -568,7 +570,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_h._r._Up._Pol.",
       "review_required": true,
-      "sources": "pwgpref07.md:64",
+      "sources": "pwgpref07.md:66",
       "fold_applied": null
     },
     {
@@ -580,7 +582,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_haddharma-P.",
       "review_required": true,
-      "sources": "pwgpref16.md:15",
+      "sources": "pwgpref16.md:17",
       "fold_applied": null
     },
     {
@@ -592,7 +594,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:B_hasp.",
       "review_required": true,
-      "sources": "pwgpref07.md:65",
+      "sources": "pwgpref07.md:67",
       "fold_applied": null
     },
     {
@@ -604,7 +606,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ch_nd._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:41",
+      "sources": "pwgpref09.md:45",
       "fold_applied": null
     },
     {
@@ -616,7 +618,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Colebr._Alg.",
       "review_required": true,
-      "sources": "pwgpref08.md:29",
+      "sources": "pwgpref08.md:31",
       "fold_applied": null
     },
     {
@@ -628,7 +630,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Colebr._Misc._Ess.",
       "review_required": true,
-      "sources": "pwgpref08.md:30",
+      "sources": "pwgpref08.md:32",
       "fold_applied": null
     },
     {
@@ -640,7 +642,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:DA_ABH.",
       "review_required": true,
-      "sources": "pwgpref19.md:12",
+      "sources": "pwgpref19.md:16",
       "fold_applied": null
     },
     {
@@ -652,7 +654,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Datt._M_m.",
       "review_required": true,
-      "sources": "pwgpref08.md:39",
+      "sources": "pwgpref08.md:41",
       "fold_applied": null
     },
     {
@@ -664,7 +666,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Da_.",
       "review_required": true,
-      "sources": "pwgpref08.md:36",
+      "sources": "pwgpref08.md:38",
       "fold_applied": null
     },
     {
@@ -676,7 +678,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Da_ak.",
       "review_required": true,
-      "sources": "pwgpref08.md:37",
+      "sources": "pwgpref08.md:39",
       "fold_applied": null
     },
     {
@@ -688,7 +690,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dev.",
       "review_required": true,
-      "sources": "pwgpref08.md:40",
+      "sources": "pwgpref08.md:42",
       "fold_applied": null
     },
     {
@@ -700,7 +702,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dev_-P.",
       "review_required": true,
-      "sources": "pwgpref16.md:20",
+      "sources": "pwgpref16.md:22",
       "fold_applied": null
     },
     {
@@ -712,7 +714,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dhar.",
       "review_required": true,
-      "sources": "pwgpref08.md:41",
+      "sources": "pwgpref08.md:43",
       "fold_applied": null
     },
     {
@@ -724,7 +726,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dhy_nav._Up.",
       "review_required": true,
-      "sources": "pwgpref08.md:43",
+      "sources": "pwgpref08.md:45",
       "fold_applied": null
     },
     {
@@ -736,7 +738,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dh_tup.",
       "review_required": true,
-      "sources": "pwgpref08.md:42",
+      "sources": "pwgpref08.md:44",
       "fold_applied": null
     },
     {
@@ -748,7 +750,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Divya-Av.",
       "review_required": true,
-      "sources": "pwgpref08.md:44",
+      "sources": "pwgpref08.md:46",
       "fold_applied": null
     },
     {
@@ -760,7 +762,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Draup.",
       "review_required": true,
-      "sources": "pwgpref08.md:45",
+      "sources": "pwgpref08.md:47",
       "fold_applied": null
     },
     {
@@ -772,7 +774,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Dr_hy.",
       "review_required": true,
-      "sources": "pwgpref16.md:21",
+      "sources": "pwgpref16.md:23",
       "fold_applied": null
     },
     {
@@ -784,7 +786,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Durgad.",
       "review_required": true,
-      "sources": "pwgpref08.md:46",
+      "sources": "pwgpref08.md:48",
       "fold_applied": null
     },
     {
@@ -796,7 +798,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:Durg_rk_t.",
       "review_required": true,
-      "sources": "pwgpref16.md:22",
+      "sources": "pwgpref16.md:24",
       "fold_applied": null
     },
     {
@@ -808,7 +810,7 @@
       "residual_class": "ortho",
       "work_id": "prov:PWG:D_j._oder_D_jabh.",
       "review_required": true,
-      "sources": "pwgpref08.md:38",
+      "sources": "pwgpref08.md:40",
       "fold_applied": null
     },
     {
@@ -820,7 +822,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:GOLD._M_N.",
       "review_required": true,
-      "sources": "pwgpref19.md:14",
+      "sources": "pwgpref19.md:18",
       "fold_applied": null
     },
     {
@@ -832,7 +834,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Garbhop.",
       "review_required": true,
-      "sources": "pwgpref08.md:51",
+      "sources": "pwgpref08.md:53",
       "fold_applied": null
     },
     {
@@ -844,7 +846,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gaudap.",
       "review_required": true,
-      "sources": "pwgpref08.md:53",
+      "sources": "pwgpref08.md:55",
       "fold_applied": null
     },
     {
@@ -856,7 +858,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ga_ar.",
       "review_required": true,
-      "sources": "pwgpref08.md:50",
+      "sources": "pwgpref08.md:52",
       "fold_applied": null
     },
     {
@@ -868,7 +870,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ga_dh.",
       "review_required": true,
-      "sources": "pwgpref08.md:52",
+      "sources": "pwgpref08.md:54",
       "fold_applied": null
     },
     {
@@ -880,7 +882,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gel._Anzz._d._k._b._Ak._d._Ww.",
       "review_required": true,
-      "sources": "pwgpref08.md:54",
+      "sources": "pwgpref08.md:56",
       "fold_applied": null
     },
     {
@@ -892,7 +894,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gha_.",
       "review_required": true,
-      "sources": "pwgpref08.md:55",
+      "sources": "pwgpref08.md:57",
       "fold_applied": null
     },
     {
@@ -904,7 +906,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gild._Bibl.",
       "review_required": true,
-      "sources": "pwgpref08.md:56",
+      "sources": "pwgpref08.md:14",
       "fold_applied": null
     },
     {
@@ -916,7 +918,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Gild._Scriptorum_Arabum_etc.",
       "review_required": true,
-      "sources": "pwgpref16.md:24",
+      "sources": "pwgpref16.md:26",
       "fold_applied": null
     },
     {
@@ -928,7 +930,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gobh.",
       "review_required": true,
-      "sources": "pwgpref16.md:26",
+      "sources": "pwgpref16.md:28",
       "fold_applied": null
     },
     {
@@ -940,7 +942,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gorr.",
       "review_required": true,
-      "sources": "pwgpref08.md:59",
+      "sources": "pwgpref08.md:61",
       "fold_applied": null
     },
     {
@@ -952,7 +954,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Got._S.",
       "review_required": true,
-      "sources": "pwgpref08.md:60",
+      "sources": "pwgpref08.md:62",
       "fold_applied": null
     },
     {
@@ -964,7 +966,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Govindabh.",
       "review_required": true,
-      "sources": "pwgpref08.md:61",
+      "sources": "pwgpref08.md:63",
       "fold_applied": null
     },
     {
@@ -976,7 +978,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:G_tag.",
       "review_required": true,
-      "sources": "pwgpref08.md:57",
+      "sources": "pwgpref08.md:59",
       "fold_applied": null
     },
     {
@@ -988,7 +990,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:G_hyas_gr.",
       "review_required": true,
-      "sources": "pwgpref08.md:62",
+      "sources": "pwgpref08.md:64",
       "fold_applied": null
     },
     {
@@ -1000,7 +1002,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:H.",
       "review_required": true,
-      "sources": "pwgpref08.md:63",
+      "sources": "pwgpref08.md:31",
       "fold_applied": null
     },
     {
@@ -1012,7 +1014,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:H._an.",
       "review_required": true,
-      "sources": "pwgpref08.md:66",
+      "sources": "pwgpref08.md:68",
       "fold_applied": null
     },
     {
@@ -1024,7 +1026,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:H._.",
       "review_required": true,
-      "sources": "pwgpref08.md:70",
+      "sources": "pwgpref08.md:72",
       "fold_applied": null
     },
     {
@@ -1036,7 +1038,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Haeb._Chrest.",
       "review_required": true,
-      "sources": "pwgpref08.md:64",
+      "sources": "pwgpref08.md:66",
       "fold_applied": null
     },
     {
@@ -1048,7 +1050,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hal_j.",
       "review_required": true,
-      "sources": "pwgpref08.md:65",
+      "sources": "pwgpref08.md:67",
       "fold_applied": null
     },
     {
@@ -1060,7 +1062,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Harisv.",
       "review_required": true,
-      "sources": "pwgpref08.md:68",
+      "sources": "pwgpref08.md:70",
       "fold_applied": null
     },
     {
@@ -1072,7 +1074,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hariv.",
       "review_required": true,
-      "sources": "pwgpref08.md:69",
+      "sources": "pwgpref08.md:71",
       "fold_applied": null
     },
     {
@@ -1084,7 +1086,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hindu_Th.",
       "review_required": true,
-      "sources": "pwgpref08.md:72",
+      "sources": "pwgpref08.md:74",
       "fold_applied": null
     },
     {
@@ -1096,7 +1098,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hiouen-Thsang",
       "review_required": true,
-      "sources": "pwgpref08.md:73",
+      "sources": "pwgpref08.md:75",
       "fold_applied": null
     },
     {
@@ -1108,7 +1110,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hiouen-thsang_I",
       "review_required": true,
-      "sources": "pwgpref16.md:27",
+      "sources": "pwgpref16.md:29",
       "fold_applied": null
     },
     {
@@ -1120,7 +1122,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hit.",
       "review_required": true,
-      "sources": "pwgpref08.md:74",
+      "sources": "pwgpref08.md:76",
       "fold_applied": null
     },
     {
@@ -1132,7 +1134,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hit._Pr.",
       "review_required": true,
-      "sources": "pwgpref08.md:75",
+      "sources": "pwgpref08.md:77",
       "fold_applied": null
     },
     {
@@ -1144,7 +1146,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hi_.",
       "review_required": true,
-      "sources": "pwgpref08.md:71",
+      "sources": "pwgpref08.md:73",
       "fold_applied": null
     },
     {
@@ -1156,7 +1158,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hort._Calc.",
       "review_required": true,
-      "sources": "pwgpref08.md:78",
+      "sources": "pwgpref08.md:80",
       "fold_applied": null
     },
     {
@@ -1168,7 +1170,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hort._beng.",
       "review_required": true,
-      "sources": "pwgpref08.md:77",
+      "sources": "pwgpref08.md:79",
       "fold_applied": null
     },
     {
@@ -1180,7 +1182,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Hor_.",
       "review_required": true,
-      "sources": "pwgpref08.md:76",
+      "sources": "pwgpref08.md:78",
       "fold_applied": null
     },
     {
@@ -1192,7 +1194,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:H_r.",
       "review_required": true,
-      "sources": "pwgpref08.md:67",
+      "sources": "pwgpref08.md:69",
       "fold_applied": null
     },
     {
@@ -1204,7 +1206,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ind._St.",
       "review_required": true,
-      "sources": "pwgpref08.md:82",
+      "sources": "pwgpref08.md:84",
       "fold_applied": null
     },
     {
@@ -1216,7 +1218,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ind._des_Kandjur",
       "review_required": true,
-      "sources": "pwgpref08.md:80",
+      "sources": "pwgpref08.md:82",
       "fold_applied": null
     },
     {
@@ -1228,7 +1230,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Indr.",
       "review_required": true,
-      "sources": "pwgpref08.md:81",
+      "sources": "pwgpref08.md:83",
       "fold_applied": null
     },
     {
@@ -1240,7 +1242,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Institutt.",
       "review_required": true,
-      "sources": "pwgpref08.md:83",
+      "sources": "pwgpref08.md:85",
       "fold_applied": null
     },
     {
@@ -1252,7 +1254,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:JOURN._of_the_AM._OR._S.",
       "review_required": true,
-      "sources": "pwgpref19.md:16",
+      "sources": "pwgpref19.md:20",
       "fold_applied": null
     },
     {
@@ -1264,7 +1266,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Jogat.",
       "review_required": true,
-      "sources": "pwgpref09.md:13",
+      "sources": "pwgpref09.md:17",
       "fold_applied": null
     },
     {
@@ -1276,7 +1278,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Journ._as.",
       "review_required": true,
-      "sources": "pwgpref09.md:14",
+      "sources": "pwgpref09.md:18",
       "fold_applied": null
     },
     {
@@ -1288,7 +1290,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Jyot.",
       "review_required": true,
-      "sources": "pwgpref08.md:58",
+      "sources": "pwgpref08.md:60",
       "fold_applied": null
     },
     {
@@ -1300,7 +1302,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:J_b._Up.",
       "review_required": true,
-      "sources": "pwgpref08.md:48",
+      "sources": "pwgpref08.md:50",
       "fold_applied": null
     },
     {
@@ -1312,7 +1314,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:J_nikad._Paddh._zu_K_tj._r.",
       "review_required": true,
-      "sources": "pwgpref16.md:28",
+      "sources": "pwgpref16.md:30",
       "fold_applied": null
     },
     {
@@ -1324,7 +1326,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:KALPADRUM_V.",
       "review_required": true,
-      "sources": "pwgpref19.md:18",
+      "sources": "pwgpref19.md:22",
       "fold_applied": null
     },
     {
@@ -1336,7 +1338,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:KA_HIN_V.",
       "review_required": true,
-      "sources": "pwgpref19.md:22",
+      "sources": "pwgpref19.md:26",
       "fold_applied": null
     },
     {
@@ -1348,7 +1350,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:KRIY_SAM.",
       "review_required": true,
-      "sources": "pwgpref19.md:24",
+      "sources": "pwgpref19.md:28",
       "fold_applied": null
     },
     {
@@ -1360,7 +1362,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kaiv._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:18",
+      "sources": "pwgpref09.md:22",
       "fold_applied": null
     },
     {
@@ -1372,7 +1374,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kaiy.",
       "review_required": true,
-      "sources": "pwgpref09.md:17",
+      "sources": "pwgpref09.md:21",
       "fold_applied": null
     },
     {
@@ -1384,7 +1386,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kap.",
       "review_required": true,
-      "sources": "pwgpref16.md:31",
+      "sources": "pwgpref16.md:33",
       "fold_applied": null
     },
     {
@@ -1396,7 +1398,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Karmaprad.",
       "review_required": true,
-      "sources": "pwgpref16.md:32",
+      "sources": "pwgpref16.md:34",
       "fold_applied": null
     },
     {
@@ -1408,7 +1410,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kath_s.",
       "review_required": true,
-      "sources": "pwgpref09.md:27",
+      "sources": "pwgpref09.md:31",
       "fold_applied": null
     },
     {
@@ -1420,7 +1422,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Kaush._Br.",
       "review_required": true,
-      "sources": "pwgpref09.md:34",
+      "sources": "pwgpref09.md:38",
       "fold_applied": null
     },
     {
@@ -1432,7 +1434,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Kaush._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:35",
+      "sources": "pwgpref09.md:39",
       "fold_applied": null
     },
     {
@@ -1444,7 +1446,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kau_.",
       "review_required": true,
-      "sources": "pwgpref09.md:32",
+      "sources": "pwgpref09.md:36",
       "fold_applied": null
     },
     {
@@ -1456,7 +1458,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kavikalpadr.",
       "review_required": true,
-      "sources": "pwgpref09.md:36",
+      "sources": "pwgpref09.md:40",
       "fold_applied": null
     },
     {
@@ -1468,7 +1470,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ka_hop.",
       "review_required": true,
-      "sources": "pwgpref09.md:28",
+      "sources": "pwgpref09.md:32",
       "fold_applied": null
     },
     {
@@ -1480,7 +1482,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kenop.",
       "review_required": true,
-      "sources": "pwgpref09.md:39",
+      "sources": "pwgpref09.md:43",
       "fold_applied": null
     },
     {
@@ -1492,7 +1494,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Khandom.",
       "review_required": true,
-      "sources": "pwgpref09.md:40",
+      "sources": "pwgpref09.md:44",
       "fold_applied": null
     },
     {
@@ -1504,7 +1506,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kos.",
       "review_required": true,
-      "sources": "pwgpref09.md:43",
+      "sources": "pwgpref09.md:47",
       "fold_applied": null
     },
     {
@@ -1516,7 +1518,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:Kosh_h_pr.",
       "review_required": true,
-      "sources": "pwgpref09.md:44",
+      "sources": "pwgpref09.md:48",
       "fold_applied": null
     },
     {
@@ -1528,7 +1530,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Kshur._Up.",
       "review_required": true,
-      "sources": "pwgpref16.md:34",
+      "sources": "pwgpref16.md:36",
       "fold_applied": null
     },
     {
@@ -1540,7 +1542,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kum_ras.",
       "review_required": true,
-      "sources": "pwgpref09.md:46",
+      "sources": "pwgpref09.md:50",
       "fold_applied": null
     },
     {
@@ -1552,7 +1554,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kunt.",
       "review_required": true,
-      "sources": "pwgpref09.md:47",
+      "sources": "pwgpref09.md:51",
       "fold_applied": null
     },
     {
@@ -1564,7 +1566,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kuvalay.",
       "review_required": true,
-      "sources": "pwgpref09.md:49",
+      "sources": "pwgpref09.md:53",
       "fold_applied": null
     },
     {
@@ -1576,7 +1578,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_damb.",
       "review_required": true,
-      "sources": "pwgpref09.md:16",
+      "sources": "pwgpref09.md:20",
       "fold_applied": null
     },
     {
@@ -1588,7 +1590,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_las.",
       "review_required": true,
-      "sources": "pwgpref09.md:19",
+      "sources": "pwgpref09.md:23",
       "fold_applied": null
     },
     {
@@ -1600,7 +1602,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_lid.",
       "review_required": true,
-      "sources": "pwgpref09.md:20",
+      "sources": "pwgpref09.md:24",
       "fold_applied": null
     },
     {
@@ -1612,7 +1614,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_lik_-P.",
       "review_required": true,
-      "sources": "pwgpref09.md:21",
+      "sources": "pwgpref09.md:25",
       "fold_applied": null
     },
     {
@@ -1624,7 +1626,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_n.",
       "review_required": true,
-      "sources": "pwgpref09.md:22",
+      "sources": "pwgpref09.md:26",
       "fold_applied": null
     },
     {
@@ -1636,7 +1638,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_r.",
       "review_required": true,
-      "sources": "pwgpref09.md:23",
+      "sources": "pwgpref09.md:27",
       "fold_applied": null
     },
     {
@@ -1648,7 +1650,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_t.",
       "review_required": true,
-      "sources": "pwgpref09.md:24",
+      "sources": "pwgpref09.md:28",
       "fold_applied": null
     },
     {
@@ -1660,7 +1662,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:K_turbh_.",
       "review_required": true,
-      "sources": "pwgpref09.md:31",
+      "sources": "pwgpref09.md:35",
       "fold_applied": null
     },
     {
@@ -1672,7 +1674,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_ty.",
       "review_required": true,
-      "sources": "pwgpref09.md:29",
+      "sources": "pwgpref09.md:33",
       "fold_applied": null
     },
     {
@@ -1684,7 +1686,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_ty._Paddh.",
       "review_required": true,
-      "sources": "pwgpref16.md:33",
+      "sources": "pwgpref16.md:35",
       "fold_applied": null
     },
     {
@@ -1696,7 +1698,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_ty._r.",
       "review_required": true,
-      "sources": "pwgpref09.md:30",
+      "sources": "pwgpref09.md:34",
       "fold_applied": null
     },
     {
@@ -1708,7 +1710,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_urap.",
       "review_required": true,
-      "sources": "pwgpref09.md:33",
+      "sources": "pwgpref09.md:37",
       "fold_applied": null
     },
     {
@@ -1720,7 +1722,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:K_vj_k.",
       "review_required": true,
-      "sources": "pwgpref09.md:37",
+      "sources": "pwgpref09.md:41",
       "fold_applied": null
     },
     {
@@ -1732,7 +1734,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_vya-Pr.",
       "review_required": true,
-      "sources": "pwgpref09.md:38",
+      "sources": "pwgpref09.md:42",
       "fold_applied": null
     },
     {
@@ -1744,7 +1746,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_.",
       "review_required": true,
-      "sources": "pwgpref09.md:15",
+      "sources": "pwgpref09.md:19",
       "fold_applied": null
     },
     {
@@ -1756,7 +1758,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_.",
       "review_required": true,
-      "sources": "pwgpref09.md:25",
+      "sources": "pwgpref09.md:29",
       "fold_applied": null
     },
     {
@@ -1768,7 +1770,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_h.",
       "review_required": true,
-      "sources": "pwgpref09.md:26",
+      "sources": "pwgpref09.md:30",
       "fold_applied": null
     },
     {
@@ -1780,7 +1782,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_rma-P.",
       "review_required": true,
-      "sources": "pwgpref09.md:48",
+      "sources": "pwgpref09.md:52",
       "fold_applied": null
     },
     {
@@ -1792,7 +1794,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:K_PI_V.",
       "review_required": true,
-      "sources": "pwgpref19.md:20",
+      "sources": "pwgpref19.md:24",
       "fold_applied": null
     },
     {
@@ -1804,7 +1806,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:LA.",
       "review_required": true,
-      "sources": "pwgpref09.md:50",
+      "sources": "pwgpref09.md:54",
       "fold_applied": null
     },
     {
@@ -1816,7 +1818,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Laghuj.",
       "review_required": true,
-      "sources": "pwgpref09.md:51",
+      "sources": "pwgpref09.md:55",
       "fold_applied": null
     },
     {
@@ -1828,7 +1830,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lalit.",
       "review_required": true,
-      "sources": "pwgpref09.md:52",
+      "sources": "pwgpref09.md:56",
       "fold_applied": null
     },
     {
@@ -1840,7 +1842,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lalitam.",
       "review_required": true,
-      "sources": "pwgpref16.md:35",
+      "sources": "pwgpref16.md:37",
       "fold_applied": null
     },
     {
@@ -1852,7 +1854,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lebensb.",
       "review_required": true,
-      "sources": "pwgpref09.md:55",
+      "sources": "pwgpref09.md:59",
       "fold_applied": null
     },
     {
@@ -1864,7 +1866,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lit.",
       "review_required": true,
-      "sources": "pwgpref09.md:58",
+      "sources": "pwgpref09.md:62",
       "fold_applied": null
     },
     {
@@ -1876,7 +1878,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Li_ga-P.",
       "review_required": true,
-      "sources": "pwgpref09.md:57",
+      "sources": "pwgpref09.md:61",
       "fold_applied": null
     },
     {
@@ -1888,7 +1890,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lois.",
       "review_required": true,
-      "sources": "pwgpref09.md:59",
+      "sources": "pwgpref09.md:14",
       "fold_applied": null
     },
     {
@@ -1900,7 +1902,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:L_y.",
       "review_required": true,
-      "sources": "pwgpref09.md:54",
+      "sources": "pwgpref09.md:58",
       "fold_applied": null
     },
     {
@@ -1912,7 +1914,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:L_l_v.",
       "review_required": true,
-      "sources": "pwgpref16.md:36",
+      "sources": "pwgpref16.md:38",
       "fold_applied": null
     },
     {
@@ -1924,7 +1926,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M.",
       "review_required": true,
-      "sources": "pwgpref09.md:60",
+      "sources": "pwgpref09.md:64",
       "fold_applied": null
     },
     {
@@ -1936,7 +1938,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:MBh.",
       "review_required": true,
-      "sources": "pwgpref09.md:80",
+      "sources": "pwgpref09.md:84",
       "fold_applied": null
     },
     {
@@ -1948,7 +1950,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:MUIR_Sanskr._Texts",
       "review_required": true,
-      "sources": "pwgpref19.md:26",
+      "sources": "pwgpref19.md:30",
       "fold_applied": null
     },
     {
@@ -1960,7 +1962,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Madhus.",
       "review_required": true,
-      "sources": "pwgpref09.md:64",
+      "sources": "pwgpref09.md:68",
       "fold_applied": null
     },
     {
@@ -1972,7 +1974,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mahop.",
       "review_required": true,
-      "sources": "pwgpref09.md:68",
+      "sources": "pwgpref09.md:72",
       "fold_applied": null
     },
     {
@@ -1984,7 +1986,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mah_n.",
       "review_required": true,
-      "sources": "pwgpref16.md:42",
+      "sources": "pwgpref16.md:44",
       "fold_applied": null
     },
     {
@@ -1996,7 +1998,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mah_n_r._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:65",
+      "sources": "pwgpref09.md:69",
       "fold_applied": null
     },
     {
@@ -2008,7 +2010,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mah_dh.",
       "review_required": true,
-      "sources": "pwgpref09.md:67",
+      "sources": "pwgpref09.md:71",
       "fold_applied": null
     },
     {
@@ -2020,7 +2022,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Maitr._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:69",
+      "sources": "pwgpref09.md:73",
       "fold_applied": null
     },
     {
@@ -2032,7 +2034,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Malam_sat.",
       "review_required": true,
-      "sources": "pwgpref09.md:70",
+      "sources": "pwgpref09.md:74",
       "fold_applied": null
     },
     {
@@ -2044,7 +2046,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mallin.",
       "review_required": true,
-      "sources": "pwgpref09.md:73",
+      "sources": "pwgpref09.md:77",
       "fold_applied": null
     },
     {
@@ -2056,7 +2058,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mat._ind.",
       "review_required": true,
-      "sources": "pwgpref09.md:77",
+      "sources": "pwgpref09.md:81",
       "fold_applied": null
     },
     {
@@ -2068,7 +2070,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mathur_n.",
       "review_required": true,
-      "sources": "pwgpref16.md:45",
+      "sources": "pwgpref16.md:47",
       "fold_applied": null
     },
     {
@@ -2080,7 +2082,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Matsya-P.",
       "review_required": true,
-      "sources": "pwgpref09.md:78",
+      "sources": "pwgpref09.md:82",
       "fold_applied": null
     },
     {
@@ -2092,7 +2094,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Matsyop.",
       "review_required": true,
-      "sources": "pwgpref09.md:79",
+      "sources": "pwgpref09.md:83",
       "fold_applied": null
     },
     {
@@ -2104,7 +2106,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ma_.",
       "review_required": true,
-      "sources": "pwgpref09.md:61",
+      "sources": "pwgpref09.md:65",
       "fold_applied": null
     },
     {
@@ -2116,7 +2118,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Ma_u_r_n.",
       "review_required": true,
-      "sources": "pwgpref09.md:76",
+      "sources": "pwgpref09.md:80",
       "fold_applied": null
     },
     {
@@ -2128,7 +2130,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Med.",
       "review_required": true,
-      "sources": "pwgpref09.md:81",
+      "sources": "pwgpref09.md:85",
       "fold_applied": null
     },
     {
@@ -2140,7 +2142,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Megh.",
       "review_required": true,
-      "sources": "pwgpref09.md:82",
+      "sources": "pwgpref09.md:86",
       "fold_applied": null
     },
     {
@@ -2152,7 +2154,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Molesw.",
       "review_required": true,
-      "sources": "pwgpref16.md:46",
+      "sources": "pwgpref16.md:48",
       "fold_applied": null
     },
     {
@@ -2164,7 +2166,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mu_._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:88",
+      "sources": "pwgpref09.md:92",
       "fold_applied": null
     },
     {
@@ -2176,7 +2178,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mu_am_l_t.",
       "review_required": true,
-      "sources": "pwgpref16.md:47",
+      "sources": "pwgpref16.md:49",
       "fold_applied": null
     },
     {
@@ -2188,7 +2190,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M_dhavak.",
       "review_required": true,
-      "sources": "pwgpref09.md:62",
+      "sources": "pwgpref09.md:66",
       "fold_applied": null
     },
     {
@@ -2200,7 +2202,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:M_dhj._Rec.",
       "review_required": true,
-      "sources": "pwgpref09.md:63",
+      "sources": "pwgpref09.md:67",
       "fold_applied": null
     },
     {
@@ -2212,7 +2214,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M_j_t.",
       "review_required": true,
-      "sources": "pwgpref16.md:43",
+      "sources": "pwgpref16.md:45",
       "fold_applied": null
     },
     {
@@ -2224,7 +2226,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M_rk._P.",
       "review_required": true,
-      "sources": "pwgpref16.md:44",
+      "sources": "pwgpref16.md:46",
       "fold_applied": null
     },
     {
@@ -2236,7 +2238,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M_._Up.",
       "review_required": true,
-      "sources": "pwgpref09.md:74",
+      "sources": "pwgpref09.md:78",
       "fold_applied": null
     },
     {
@@ -2248,7 +2250,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:M_._Up._K_r.",
       "review_required": true,
-      "sources": "pwgpref09.md:75",
+      "sources": "pwgpref09.md:79",
       "fold_applied": null
     },
     {
@@ -2260,7 +2262,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:M_l._asiat.",
       "review_required": true,
-      "sources": "pwgpref09.md:83",
+      "sources": "pwgpref09.md:87",
       "fold_applied": null
     },
     {
@@ -2272,7 +2274,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:M_m._sur_l_Inde_Reinaud",
       "review_required": true,
-      "sources": "pwgpref09.md:84",
+      "sources": "pwgpref09.md:88",
       "fold_applied": null
     },
     {
@@ -2284,7 +2286,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:M_kkh.",
       "review_required": true,
-      "sources": "pwgpref09.md:86",
+      "sources": "pwgpref09.md:90",
       "fold_applied": null
     },
     {
@@ -2296,7 +2298,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:N.",
       "review_required": true,
-      "sources": "pwgpref09.md:89",
+      "sources": "pwgpref09.md:35",
       "fold_applied": null
     },
     {
@@ -2308,7 +2310,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:NIGH._PR.",
       "review_required": true,
-      "sources": "pwgpref19.md:28",
+      "sources": "pwgpref19.md:32",
       "fold_applied": null
     },
     {
@@ -2320,7 +2322,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Naigh.",
       "review_required": true,
-      "sources": "pwgpref09.md:90",
+      "sources": "pwgpref09.md:94",
       "fold_applied": null
     },
     {
@@ -2332,7 +2334,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Navar.",
       "review_required": true,
-      "sources": "pwgpref09.md:94",
+      "sources": "pwgpref09.md:98",
       "fold_applied": null
     },
     {
@@ -2344,7 +2346,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Nid_na-S.",
       "review_required": true,
-      "sources": "pwgpref09.md:95",
+      "sources": "pwgpref09.md:99",
       "fold_applied": null
     },
     {
@@ -2356,7 +2358,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Nir.",
       "review_required": true,
-      "sources": "pwgpref10.md:15",
+      "sources": "pwgpref10.md:17",
       "fold_applied": null
     },
     {
@@ -2368,7 +2370,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ny_ya-S.",
       "review_required": true,
-      "sources": "pwgpref10.md:17",
+      "sources": "pwgpref10.md:19",
       "fold_applied": null
     },
     {
@@ -2380,7 +2382,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:N_n_rthak.",
       "review_required": true,
-      "sources": "pwgpref09.md:92",
+      "sources": "pwgpref09.md:96",
       "fold_applied": null
     },
     {
@@ -2392,7 +2394,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:N_r.",
       "review_required": true,
-      "sources": "pwgpref09.md:93",
+      "sources": "pwgpref09.md:97",
       "fold_applied": null
     },
     {
@@ -2404,7 +2406,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:N_r_jana_akr.",
       "review_required": true,
-      "sources": "pwgpref16.md:48",
+      "sources": "pwgpref16.md:50",
       "fold_applied": null
     },
     {
@@ -2416,7 +2418,7 @@
       "residual_class": "spacing",
       "work_id": "prov:PWG:N_l._oder_N_lak.",
       "review_required": true,
-      "sources": "pwgpref10.md:14",
+      "sources": "pwgpref10.md:16",
       "fold_applied": null
     },
     {
@@ -2428,7 +2430,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:N_tipr.",
       "review_required": true,
-      "sources": "pwgpref10.md:16",
+      "sources": "pwgpref10.md:18",
       "fold_applied": null
     },
     {
@@ -2440,7 +2442,7 @@
       "residual_class": null,
       "work_id": null,
       "review_required": false,
-      "sources": "pwgpref10.md:18",
+      "sources": "pwgpref10.md:20",
       "fold_applied": null
     },
     {
@@ -2452,7 +2454,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Padap.",
       "review_required": true,
-      "sources": "pwgpref10.md:19",
+      "sources": "pwgpref10.md:21",
       "fold_applied": null
     },
     {
@@ -2464,7 +2466,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Param._Up.",
       "review_required": true,
-      "sources": "pwgpref16.md:50",
+      "sources": "pwgpref16.md:52",
       "fold_applied": null
     },
     {
@@ -2476,7 +2478,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Par_.",
       "review_required": true,
-      "sources": "pwgpref10.md:22",
+      "sources": "pwgpref10.md:24",
       "fold_applied": null
     },
     {
@@ -2488,7 +2490,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Par_arapaddh.",
       "review_required": true,
-      "sources": "pwgpref16.md:49",
+      "sources": "pwgpref16.md:51",
       "fold_applied": null
     },
     {
@@ -2500,7 +2502,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pat.",
       "review_required": true,
-      "sources": "pwgpref10.md:24",
+      "sources": "pwgpref10.md:26",
       "fold_applied": null
     },
     {
@@ -2512,7 +2514,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pat._Yog_.",
       "review_required": true,
-      "sources": "pwgpref10.md:25",
+      "sources": "pwgpref10.md:27",
       "fold_applied": null
     },
     {
@@ -2524,7 +2526,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pathy_pathyav.",
       "review_required": true,
-      "sources": "pwgpref16.md:51",
+      "sources": "pwgpref16.md:53",
       "fold_applied": null
     },
     {
@@ -2536,7 +2538,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pa_kat.",
       "review_required": true,
-      "sources": "pwgpref10.md:20",
+      "sources": "pwgpref10.md:22",
       "fold_applied": null
     },
     {
@@ -2548,7 +2550,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Pa_kav._Br.",
       "review_required": true,
-      "sources": "pwgpref10.md:21",
+      "sources": "pwgpref10.md:23",
       "fold_applied": null
     },
     {
@@ -2560,7 +2562,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pent.",
       "review_required": true,
-      "sources": "pwgpref10.md:26",
+      "sources": "pwgpref10.md:28",
       "fold_applied": null
     },
     {
@@ -2572,7 +2574,7 @@
       "residual_class": "spacing",
       "work_id": "prov:PWG:Prab._oder_Prabodh.",
       "review_required": true,
-      "sources": "pwgpref10.md:27",
+      "sources": "pwgpref10.md:29",
       "fold_applied": null
     },
     {
@@ -2584,7 +2586,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pravar._oder_Pravar_dhy.",
       "review_required": true,
-      "sources": "pwgpref10.md:31",
+      "sources": "pwgpref10.md:33",
       "fold_applied": null
     },
     {
@@ -2596,7 +2598,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pra_nop.",
       "review_required": true,
-      "sources": "pwgpref10.md:28",
+      "sources": "pwgpref10.md:30",
       "fold_applied": null
     },
     {
@@ -2608,7 +2610,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:Pr_ja_kittav.",
       "review_required": true,
-      "sources": "pwgpref10.md:29",
+      "sources": "pwgpref10.md:31",
       "fold_applied": null
     },
     {
@@ -2620,7 +2622,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pr_t._oder_Pr_ti_.",
       "review_required": true,
-      "sources": "pwgpref10.md:30",
+      "sources": "pwgpref10.md:32",
       "fold_applied": null
     },
     {
@@ -2632,7 +2634,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Pur.",
       "review_required": true,
-      "sources": "pwgpref10.md:32",
+      "sources": "pwgpref10.md:34",
       "fold_applied": null
     },
     {
@@ -2644,7 +2646,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:Purush.",
       "review_required": true,
-      "sources": "pwgpref10.md:33",
+      "sources": "pwgpref10.md:35",
       "fold_applied": null
     },
     {
@@ -2656,7 +2658,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Pushpas.",
       "review_required": true,
-      "sources": "pwgpref10.md:34",
+      "sources": "pwgpref10.md:36",
       "fold_applied": null
     },
     {
@@ -2668,7 +2670,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:P_r._G_hy.",
       "review_required": true,
-      "sources": "pwgpref10.md:23",
+      "sources": "pwgpref10.md:25",
       "fold_applied": null
     },
     {
@@ -2680,7 +2682,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:P_AKAK.",
       "review_required": true,
-      "sources": "pwgpref19.md:30",
+      "sources": "pwgpref19.md:34",
       "fold_applied": null
     },
     {
@@ -2692,7 +2694,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:R.",
       "review_required": true,
-      "sources": "pwgpref10.md:35",
+      "sources": "pwgpref10.md:37",
       "fold_applied": null
     },
     {
@@ -2704,7 +2706,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:RV.",
       "review_required": true,
-      "sources": "pwgpref10.md:51",
+      "sources": "pwgpref10.md:53",
       "fold_applied": null
     },
     {
@@ -2716,7 +2718,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:RV._Pr_t._oder_Pr_ti_.",
       "review_required": true,
-      "sources": "pwgpref10.md:52",
+      "sources": "pwgpref10.md:54",
       "fold_applied": null
     },
     {
@@ -2728,7 +2730,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ragh.",
       "review_required": true,
-      "sources": "pwgpref10.md:39",
+      "sources": "pwgpref10.md:41",
       "fold_applied": null
     },
     {
@@ -2740,7 +2742,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ragh._ed._Calc.",
       "review_required": true,
-      "sources": "pwgpref10.md:40",
+      "sources": "pwgpref10.md:42",
       "fold_applied": null
     },
     {
@@ -2752,7 +2754,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Raghun.",
       "review_required": true,
-      "sources": "pwgpref16.md:52",
+      "sources": "pwgpref16.md:54",
       "fold_applied": null
     },
     {
@@ -2764,7 +2766,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ram_n.",
       "review_required": true,
-      "sources": "pwgpref10.md:42",
+      "sources": "pwgpref10.md:44",
       "fold_applied": null
     },
     {
@@ -2776,7 +2778,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Rasam.",
       "review_required": true,
-      "sources": "pwgpref10.md:44",
+      "sources": "pwgpref10.md:46",
       "fold_applied": null
     },
     {
@@ -2788,7 +2790,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ratim.",
       "review_required": true,
-      "sources": "pwgpref10.md:45",
+      "sources": "pwgpref10.md:47",
       "fold_applied": null
     },
     {
@@ -2800,7 +2802,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ratnak.",
       "review_required": true,
-      "sources": "pwgpref10.md:46",
+      "sources": "pwgpref10.md:48",
       "fold_applied": null
     },
     {
@@ -2812,7 +2814,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ratnam.",
       "review_required": true,
-      "sources": "pwgpref10.md:47;pwgpref16.md:53",
+      "sources": "pwgpref10.md:49",
       "fold_applied": null
     },
     {
@@ -2824,7 +2826,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ratn_v.",
       "review_required": true,
-      "sources": "pwgpref10.md:48",
+      "sources": "pwgpref10.md:50",
       "fold_applied": null
     },
     {
@@ -2836,7 +2838,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Roxb._Fl._ind.",
       "review_required": true,
-      "sources": "pwgpref10.md:49",
+      "sources": "pwgpref10.md:51",
       "fold_applied": null
     },
     {
@@ -2848,7 +2850,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Rt.",
       "review_required": true,
-      "sources": "pwgpref10.md:50",
+      "sources": "pwgpref10.md:52",
       "fold_applied": null
     },
     {
@@ -2860,7 +2862,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:R_gan.",
       "review_required": true,
-      "sources": "pwgpref10.md:36",
+      "sources": "pwgpref10.md:38",
       "fold_applied": null
     },
     {
@@ -2872,7 +2874,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:R_gav.",
       "review_required": true,
-      "sources": "pwgpref10.md:38",
+      "sources": "pwgpref10.md:40",
       "fold_applied": null
     },
     {
@@ -2884,7 +2886,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:R_jam.",
       "review_required": true,
-      "sources": "pwgpref10.md:41",
+      "sources": "pwgpref10.md:43",
       "fold_applied": null
     },
     {
@@ -2896,7 +2898,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:R_matarkav.",
       "review_required": true,
-      "sources": "pwgpref10.md:43",
+      "sources": "pwgpref10.md:45",
       "fold_applied": null
     },
     {
@@ -2908,7 +2910,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:R_SHTRAP_LAP.",
       "review_required": true,
-      "sources": "pwgpref19.md:32",
+      "sources": "pwgpref19.md:36",
       "fold_applied": null
     },
     {
@@ -2920,7 +2922,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:SADDH._P.",
       "review_required": true,
-      "sources": "pwgpref19.md:34",
+      "sources": "pwgpref19.md:38",
       "fold_applied": null
     },
     {
@@ -2932,7 +2934,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:SOM._NAL.",
       "review_required": true,
-      "sources": "pwgpref19.md:36",
+      "sources": "pwgpref19.md:40",
       "fold_applied": null
     },
     {
@@ -2944,7 +2946,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:SV.",
       "review_required": true,
-      "sources": "pwgpref10.md:77",
+      "sources": "pwgpref10.md:79",
       "fold_applied": null
     },
     {
@@ -2956,7 +2958,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Saddh._L.",
       "review_required": true,
-      "sources": "pwgpref10.md:53",
+      "sources": "pwgpref10.md:55",
       "fold_applied": null
     },
     {
@@ -2968,7 +2970,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Saddh._P._4.",
       "review_required": true,
-      "sources": "pwgpref10.md:57",
+      "sources": "pwgpref10.md:59",
       "fold_applied": null
     },
     {
@@ -2980,7 +2982,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Sarvop._S.",
       "review_required": true,
-      "sources": "pwgpref10.md:63",
+      "sources": "pwgpref10.md:65",
       "fold_applied": null
     },
     {
@@ -2992,7 +2994,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Saun.",
       "review_required": true,
-      "sources": "pwgpref10.md:64",
+      "sources": "pwgpref10.md:66",
       "fold_applied": null
     },
     {
@@ -3004,7 +3006,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Sa_sk_rat.",
       "review_required": true,
-      "sources": "pwgpref16.md:54",
+      "sources": "pwgpref16.md:56",
       "fold_applied": null
     },
     {
@@ -3016,7 +3018,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:Sa_g_tad.",
       "review_required": true,
-      "sources": "pwgpref10.md:60",
+      "sources": "pwgpref10.md:62",
       "fold_applied": null
     },
     {
@@ -3028,7 +3030,7 @@
       "residual_class": "spacing",
       "work_id": null,
       "review_required": false,
-      "sources": "pwgpref10.md:66",
+      "sources": "pwgpref10.md:68",
       "fold_applied": null
     },
     {
@@ -3040,7 +3042,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Sha_v._Br.",
       "review_required": true,
-      "sources": "pwgpref10.md:67",
+      "sources": "pwgpref10.md:69",
       "fold_applied": null
     },
     {
@@ -3052,7 +3054,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Siddh._K.",
       "review_required": true,
-      "sources": "pwgpref10.md:70",
+      "sources": "pwgpref10.md:72",
       "fold_applied": null
     },
     {
@@ -3064,7 +3066,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Siddh_ntam.",
       "review_required": true,
-      "sources": "pwgpref10.md:69",
+      "sources": "pwgpref10.md:71",
       "fold_applied": null
     },
     {
@@ -3076,7 +3078,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Siddh_nta_ir.",
       "review_required": true,
-      "sources": "pwgpref10.md:68",
+      "sources": "pwgpref10.md:70",
       "fold_applied": null
     },
     {
@@ -3088,7 +3090,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Skanda-P.",
       "review_required": true,
-      "sources": "pwgpref10.md:71",
+      "sources": "pwgpref10.md:73",
       "fold_applied": null
     },
     {
@@ -3100,7 +3102,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Smarad.",
       "review_required": true,
-      "sources": "pwgpref16.md:55",
+      "sources": "pwgpref16.md:57",
       "fold_applied": null
     },
     {
@@ -3112,7 +3114,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:St.",
       "review_required": true,
-      "sources": "pwgpref10.md:72",
+      "sources": "pwgpref10.md:74",
       "fold_applied": null
     },
     {
@@ -3124,7 +3126,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Subh.",
       "review_required": true,
-      "sources": "pwgpref16.md:56",
+      "sources": "pwgpref16.md:58",
       "fold_applied": null
     },
     {
@@ -3136,7 +3138,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Sukhab.",
       "review_required": true,
-      "sources": "pwgpref16.md:57",
+      "sources": "pwgpref16.md:59",
       "fold_applied": null
     },
     {
@@ -3148,7 +3150,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Sund.",
       "review_required": true,
-      "sources": "pwgpref10.md:74",
+      "sources": "pwgpref10.md:76",
       "fold_applied": null
     },
     {
@@ -3160,7 +3162,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Suvar_apr.",
       "review_required": true,
-      "sources": "pwgpref10.md:76",
+      "sources": "pwgpref10.md:78",
       "fold_applied": null
     },
     {
@@ -3172,7 +3174,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Su_r.",
       "review_required": true,
-      "sources": "pwgpref10.md:73",
+      "sources": "pwgpref10.md:75",
       "fold_applied": null
     },
     {
@@ -3184,7 +3186,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_h._D.",
       "review_required": true,
-      "sources": "pwgpref10.md:58",
+      "sources": "pwgpref10.md:60",
       "fold_applied": null
     },
     {
@@ -3196,7 +3198,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_j.",
       "review_required": true,
-      "sources": "pwgpref10.md:59",
+      "sources": "pwgpref10.md:61",
       "fold_applied": null
     },
     {
@@ -3208,7 +3210,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_ras.",
       "review_required": true,
-      "sources": "pwgpref10.md:62",
+      "sources": "pwgpref10.md:64",
       "fold_applied": null
     },
     {
@@ -3220,7 +3222,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_v.",
       "review_required": true,
-      "sources": "pwgpref10.md:65",
+      "sources": "pwgpref10.md:67",
       "fold_applied": null
     },
     {
@@ -3232,7 +3234,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_khyak.",
       "review_required": true,
-      "sources": "pwgpref10.md:61",
+      "sources": "pwgpref10.md:63",
       "fold_applied": null
     },
     {
@@ -3244,7 +3246,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:S_ryas.",
       "review_required": true,
-      "sources": "pwgpref10.md:75",
+      "sources": "pwgpref10.md:77",
       "fold_applied": null
     },
     {
@@ -3256,7 +3258,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:TBr.",
       "review_required": true,
-      "sources": "pwgpref16.md:59",
+      "sources": "pwgpref16.md:61",
       "fold_applied": null
     },
     {
@@ -3268,7 +3270,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:TS.",
       "review_required": true,
-      "sources": "pwgpref10.md:85",
+      "sources": "pwgpref10.md:87",
       "fold_applied": null
     },
     {
@@ -3280,7 +3282,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:TS._Anukr.",
       "review_required": true,
-      "sources": "pwgpref10.md:86",
+      "sources": "pwgpref10.md:88",
       "fold_applied": null
     },
     {
@@ -3292,7 +3294,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Taitt._Br.",
       "review_required": true,
-      "sources": "pwgpref10.md:79",
+      "sources": "pwgpref10.md:81",
       "fold_applied": null
     },
     {
@@ -3304,7 +3306,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Taitt._Pr_t.",
       "review_required": true,
-      "sources": "pwgpref10.md:80",
+      "sources": "pwgpref10.md:82",
       "fold_applied": null
     },
     {
@@ -3316,7 +3318,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Taitt._r.",
       "review_required": true,
-      "sources": "pwgpref10.md:78",
+      "sources": "pwgpref10.md:80",
       "fold_applied": null
     },
     {
@@ -3328,7 +3330,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Tantras.",
       "review_required": true,
-      "sources": "pwgpref10.md:81",
+      "sources": "pwgpref10.md:83",
       "fold_applied": null
     },
     {
@@ -3340,7 +3342,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Tattvas.",
       "review_required": true,
-      "sources": "pwgpref16.md:58",
+      "sources": "pwgpref16.md:60",
       "fold_applied": null
     },
     {
@@ -3352,7 +3354,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Tejov._Up.",
       "review_required": true,
-      "sources": "pwgpref10.md:82",
+      "sources": "pwgpref10.md:84",
       "fold_applied": null
     },
     {
@@ -3364,7 +3366,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Tib._Lebensb._ky.",
       "review_required": true,
-      "sources": "pwgpref10.md:83",
+      "sources": "pwgpref10.md:85",
       "fold_applied": null
     },
     {
@@ -3376,7 +3378,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Tithy_dit.",
       "review_required": true,
-      "sources": "pwgpref16.md:60",
+      "sources": "pwgpref16.md:62",
       "fold_applied": null
     },
     {
@@ -3388,7 +3390,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Trans._R._A._S.",
       "review_required": true,
-      "sources": "pwgpref16.md:61",
+      "sources": "pwgpref16.md:63",
       "fold_applied": null
     },
     {
@@ -3400,7 +3402,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Trik.",
       "review_required": true,
-      "sources": "pwgpref10.md:84",
+      "sources": "pwgpref10.md:35",
       "fold_applied": null
     },
     {
@@ -3412,7 +3414,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:UPAG._AV.",
       "review_required": true,
-      "sources": "pwgpref19.md:38",
+      "sources": "pwgpref19.md:42",
       "fold_applied": null
     },
     {
@@ -3424,7 +3426,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Udv_hat.",
       "review_required": true,
-      "sources": "pwgpref16.md:62",
+      "sources": "pwgpref16.md:64",
       "fold_applied": null
     },
     {
@@ -3436,7 +3438,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Up._und_Upak.",
       "review_required": true,
-      "sources": "pwgpref16.md:63",
+      "sources": "pwgpref16.md:65",
       "fold_applied": null
     },
     {
@@ -3448,7 +3450,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Upal.",
       "review_required": true,
-      "sources": "pwgpref10.md:89",
+      "sources": "pwgpref10.md:91",
       "fold_applied": null
     },
     {
@@ -3460,7 +3462,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Utt._R_mac.",
       "review_required": true,
-      "sources": "pwgpref10.md:90",
+      "sources": "pwgpref10.md:92",
       "fold_applied": null
     },
     {
@@ -3472,7 +3474,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:U_.",
       "review_required": true,
-      "sources": "pwgpref10.md:87",
+      "sources": "pwgpref10.md:89",
       "fold_applied": null
     },
     {
@@ -3484,7 +3486,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:U_dik.",
       "review_required": true,
-      "sources": "pwgpref10.md:88",
+      "sources": "pwgpref10.md:90",
       "fold_applied": null
     },
     {
@@ -3496,7 +3498,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:VAGR_SANAS_DHANAM.",
       "review_required": true,
-      "sources": "pwgpref19.md:40",
+      "sources": "pwgpref19.md:44",
       "fold_applied": null
     },
     {
@@ -3508,7 +3510,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:VP.",
       "review_required": true,
-      "sources": "pwgpref11.md:39",
+      "sources": "pwgpref11.md:41",
       "fold_applied": null
     },
     {
@@ -3520,7 +3522,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:VS.",
       "review_required": true,
-      "sources": "pwgpref11.md:40",
+      "sources": "pwgpref11.md:42",
       "fold_applied": null
     },
     {
@@ -3532,7 +3534,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:VS._Pr_t.",
       "review_required": true,
-      "sources": "pwgpref11.md:41",
+      "sources": "pwgpref11.md:43",
       "fold_applied": null
     },
     {
@@ -3544,7 +3546,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vaidy.",
       "review_required": true,
-      "sources": "pwgpref10.md:91",
+      "sources": "pwgpref10.md:93",
       "fold_applied": null
     },
     {
@@ -3556,7 +3558,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vai_.",
       "review_required": true,
-      "sources": "pwgpref10.md:92",
+      "sources": "pwgpref10.md:94",
       "fold_applied": null
     },
     {
@@ -3568,7 +3570,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Var.",
       "review_required": true,
-      "sources": "pwgpref10.md:96",
+      "sources": "pwgpref10.md:98",
       "fold_applied": null
     },
     {
@@ -3580,7 +3582,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Var_h._B_h.",
       "review_required": true,
-      "sources": "pwgpref10.md:97",
+      "sources": "pwgpref10.md:99",
       "fold_applied": null
     },
     {
@@ -3592,7 +3594,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Var_h._B_h._S.",
       "review_required": true,
-      "sources": "pwgpref11.md:14",
+      "sources": "pwgpref11.md:16",
       "fold_applied": null
     },
     {
@@ -3604,7 +3606,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Var_h._L._J_t.",
       "review_required": true,
-      "sources": "pwgpref11.md:15",
+      "sources": "pwgpref11.md:17",
       "fold_applied": null
     },
     {
@@ -3616,7 +3618,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Veda-P.",
       "review_required": true,
-      "sources": "pwgpref11.md:20",
+      "sources": "pwgpref11.md:22",
       "fold_applied": null
     },
     {
@@ -3628,7 +3630,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ved_ntas.",
       "review_required": true,
-      "sources": "pwgpref11.md:19",
+      "sources": "pwgpref11.md:21",
       "fold_applied": null
     },
     {
@@ -3640,7 +3642,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ved_ntas._Allah.",
       "review_required": true,
-      "sources": "pwgpref16.md:65",
+      "sources": "pwgpref16.md:67",
       "fold_applied": null
     },
     {
@@ -3652,7 +3654,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Verh._d._k._s._G._d._Ww.",
       "review_required": true,
-      "sources": "pwgpref16.md:67",
+      "sources": "pwgpref16.md:69",
       "fold_applied": null
     },
     {
@@ -3664,7 +3666,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Verz._d._B._H.",
       "review_required": true,
-      "sources": "pwgpref11.md:21",
+      "sources": "pwgpref11.md:23",
       "fold_applied": null
     },
     {
@@ -3676,7 +3678,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Verz._d._Kopenh._H.",
       "review_required": true,
-      "sources": "pwgpref11.md:22",
+      "sources": "pwgpref11.md:24",
       "fold_applied": null
     },
     {
@@ -3688,7 +3690,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Verz._d._Pet._H.",
       "review_required": true,
-      "sources": "pwgpref11.md:23",
+      "sources": "pwgpref11.md:25",
       "fold_applied": null
     },
     {
@@ -3700,7 +3702,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vet.",
       "review_required": true,
-      "sources": "pwgpref11.md:24",
+      "sources": "pwgpref11.md:26",
       "fold_applied": null
     },
     {
@@ -3712,7 +3714,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Ve_is.",
       "review_required": true,
-      "sources": "pwgpref16.md:66",
+      "sources": "pwgpref16.md:68",
       "fold_applied": null
     },
     {
@@ -3724,7 +3726,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vid.",
       "review_required": true,
-      "sources": "pwgpref11.md:26",
+      "sources": "pwgpref11.md:28",
       "fold_applied": null
     },
     {
@@ -3736,7 +3738,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vidagdhamukham.",
       "review_required": true,
-      "sources": "pwgpref16.md:68",
+      "sources": "pwgpref16.md:70",
       "fold_applied": null
     },
     {
@@ -3748,7 +3750,7 @@
       "residual_class": "spacing",
       "work_id": "prov:PWG:Vikr._oder_Vikram.",
       "review_required": true,
-      "sources": "pwgpref11.md:27",
+      "sources": "pwgpref11.md:29",
       "fold_applied": null
     },
     {
@@ -3760,7 +3762,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Viv_dac.",
       "review_required": true,
-      "sources": "pwgpref11.md:29",
+      "sources": "pwgpref11.md:31",
       "fold_applied": null
     },
     {
@@ -3772,7 +3774,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Viv_d_r_.",
       "review_required": true,
-      "sources": "pwgpref16.md:69",
+      "sources": "pwgpref16.md:71",
       "fold_applied": null
     },
     {
@@ -3784,7 +3786,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vi_v.",
       "review_required": true,
-      "sources": "pwgpref11.md:25",
+      "sources": "pwgpref11.md:27",
       "fold_applied": null
     },
     {
@@ -3796,7 +3798,7 @@
       "residual_class": "spacing",
       "work_id": "prov:PWG:Vop._oder_Vopad.",
       "review_required": true,
-      "sources": "pwgpref11.md:38",
+      "sources": "pwgpref11.md:40",
       "fold_applied": null
     },
     {
@@ -3808,7 +3810,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vyavah_rat.",
       "review_required": true,
-      "sources": "pwgpref11.md:30",
+      "sources": "pwgpref11.md:32",
       "fold_applied": null
     },
     {
@@ -3820,7 +3822,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Vyutp.",
       "review_required": true,
-      "sources": "pwgpref11.md:31",
+      "sources": "pwgpref11.md:33",
       "fold_applied": null
     },
     {
@@ -3832,7 +3834,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_lakh.",
       "review_required": true,
-      "sources": "pwgpref10.md:95",
+      "sources": "pwgpref10.md:97",
       "fold_applied": null
     },
     {
@@ -3844,7 +3846,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_r._P.",
       "review_required": true,
-      "sources": "pwgpref16.md:64",
+      "sources": "pwgpref16.md:66",
       "fold_applied": null
     },
     {
@@ -3856,7 +3858,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_rtt.",
       "review_required": true,
-      "sources": "pwgpref11.md:16",
+      "sources": "pwgpref11.md:18",
       "fold_applied": null
     },
     {
@@ -3868,7 +3870,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_sav.",
       "review_required": true,
-      "sources": "pwgpref11.md:17",
+      "sources": "pwgpref11.md:19",
       "fold_applied": null
     },
     {
@@ -3880,7 +3882,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_yu-P.",
       "review_required": true,
-      "sources": "pwgpref10.md:93",
+      "sources": "pwgpref10.md:95",
       "fold_applied": null
     },
     {
@@ -3892,7 +3894,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_asp.",
       "review_required": true,
-      "sources": "pwgpref10.md:94",
+      "sources": "pwgpref10.md:96",
       "fold_applied": null
     },
     {
@@ -3904,7 +3906,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:V_ram.",
       "review_required": true,
-      "sources": "pwgpref11.md:28",
+      "sources": "pwgpref11.md:30",
       "fold_applied": null
     },
     {
@@ -3916,7 +3918,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:West.",
       "review_required": true,
-      "sources": "pwgpref11.md:42",
+      "sources": "pwgpref11.md:44",
       "fold_applied": null
     },
     {
@@ -3928,7 +3930,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Wils.",
       "review_required": true,
-      "sources": "pwgpref11.md:43",
+      "sources": "pwgpref11.md:45",
       "fold_applied": null
     },
     {
@@ -3940,7 +3942,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Wind._Sancara",
       "review_required": true,
-      "sources": "pwgpref11.md:44",
+      "sources": "pwgpref11.md:46",
       "fold_applied": null
     },
     {
@@ -3952,7 +3954,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Wise",
       "review_required": true,
-      "sources": "pwgpref11.md:45",
+      "sources": "pwgpref11.md:47",
       "fold_applied": null
     },
     {
@@ -3976,7 +3978,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Yavane_v.",
       "review_required": true,
-      "sources": "pwgpref09.md:12",
+      "sources": "pwgpref09.md:16",
       "fold_applied": null
     },
     {
@@ -3988,7 +3990,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Yogas.",
       "review_required": true,
-      "sources": "pwgpref16.md:29",
+      "sources": "pwgpref16.md:31",
       "fold_applied": null
     },
     {
@@ -4000,7 +4002,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Yuktikalpat.",
       "review_required": true,
-      "sources": "pwgpref16.md:30",
+      "sources": "pwgpref16.md:32",
       "fold_applied": null
     },
     {
@@ -4012,7 +4014,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Z._d._d._m._G.",
       "review_required": true,
-      "sources": "pwgpref11.md:46",
+      "sources": "pwgpref11.md:19",
       "fold_applied": null
     },
     {
@@ -4024,7 +4026,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Z._f._d._K._d._M.",
       "review_required": true,
-      "sources": "pwgpref11.md:47",
+      "sources": "pwgpref11.md:49",
       "fold_applied": null
     },
     {
@@ -4036,7 +4038,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Z._f._d._W._d._Spr.",
       "review_required": true,
-      "sources": "pwgpref11.md:48",
+      "sources": "pwgpref11.md:50",
       "fold_applied": null
     },
     {
@@ -4048,7 +4050,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Z._f._vgl._Spr.",
       "review_required": true,
-      "sources": "pwgpref11.md:49",
+      "sources": "pwgpref11.md:51",
       "fold_applied": null
     },
     {
@@ -4060,7 +4062,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:Zur_Geschichte_u._s._w._Lassen",
       "review_required": true,
-      "sources": "pwgpref11.md:50",
+      "sources": "pwgpref11.md:52",
       "fold_applied": null
     },
     {
@@ -4072,7 +4074,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Zur_L._u._G._d._W.",
       "review_required": true,
-      "sources": "pwgpref11.md:51",
+      "sources": "pwgpref11.md:53",
       "fold_applied": null
     },
     {
@@ -4084,7 +4086,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Bha_.",
       "review_required": true,
-      "sources": "pwgpref07.md:53",
+      "sources": "pwgpref07.md:55",
       "fold_applied": null
     },
     {
@@ -4096,7 +4098,7 @@
       "residual_class": "ambiguous",
       "work_id": "prov:PWG:Bh_sh_p.",
       "review_required": true,
-      "sources": "pwgpref07.md:52",
+      "sources": "pwgpref07.md:54",
       "fold_applied": null
     },
     {
@@ -4108,7 +4110,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Brahma-S.",
       "review_required": true,
-      "sources": "pwgpref07.md:61",
+      "sources": "pwgpref07.md:63",
       "fold_applied": null
     },
     {
@@ -4120,7 +4122,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Kir.",
       "review_required": true,
-      "sources": "pwgpref09.md:42",
+      "sources": "pwgpref09.md:46",
       "fold_applied": null
     },
     {
@@ -4132,7 +4134,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Kull.",
       "review_required": true,
-      "sources": "pwgpref09.md:45",
+      "sources": "pwgpref09.md:49",
       "fold_applied": null
     },
     {
@@ -4144,7 +4146,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Lalit._Calc.",
       "review_required": true,
-      "sources": "pwgpref09.md:53",
+      "sources": "pwgpref09.md:57",
       "fold_applied": null
     },
     {
@@ -4156,7 +4158,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Mah_v.",
       "review_required": true,
-      "sources": "pwgpref09.md:66",
+      "sources": "pwgpref09.md:70",
       "fold_applied": null
     },
     {
@@ -4168,7 +4170,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Mit.",
       "review_required": true,
-      "sources": "pwgpref09.md:85",
+      "sources": "pwgpref09.md:89",
       "fold_applied": null
     },
     {
@@ -4180,7 +4182,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:Mudr_r.",
       "review_required": true,
-      "sources": "pwgpref09.md:87",
+      "sources": "pwgpref09.md:91",
       "fold_applied": null
     },
     {
@@ -4192,7 +4194,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:M_lat.",
       "review_required": true,
-      "sources": "pwgpref09.md:71",
+      "sources": "pwgpref09.md:75",
       "fold_applied": null
     },
     {
@@ -4204,7 +4206,7 @@
       "residual_class": "ocr_key",
       "work_id": "prov:PWG:M_lav.",
       "review_required": true,
-      "sources": "pwgpref09.md:72",
+      "sources": "pwgpref09.md:76",
       "fold_applied": null
     },
     {
@@ -4216,7 +4218,7 @@
       "residual_class": "ambiguous",
       "work_id": "prov:PWG:Naish.",
       "review_required": true,
-      "sources": "pwgpref09.md:91",
+      "sources": "pwgpref09.md:95",
       "fold_applied": null
     },
     {
@@ -4228,7 +4230,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:an.",
       "review_required": true,
-      "sources": "pwgpref07.md:25",
+      "sources": "pwgpref07.md:27",
       "fold_applied": null
     },
     {
@@ -4240,7 +4242,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:avj.",
       "review_required": true,
-      "sources": "pwgpref07.md:40",
+      "sources": "pwgpref07.md:42",
       "fold_applied": null
     },
     {
@@ -4252,7 +4254,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:ga_a.",
       "review_required": true,
-      "sources": "pwgpref08.md:49",
+      "sources": "pwgpref08.md:51",
       "fold_applied": null
     },
     {
@@ -4264,7 +4266,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:v._l.",
       "review_required": true,
-      "sources": "pwgpref11.md:37",
+      "sources": "pwgpref11.md:39",
       "fold_applied": null
     },
     {
@@ -4276,7 +4278,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:ved.",
       "review_required": true,
-      "sources": "pwgpref11.md:18",
+      "sources": "pwgpref11.md:20",
       "fold_applied": null
     },
     {
@@ -4288,7 +4290,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:hnikat.",
       "review_required": true,
-      "sources": "pwgpref07.md:18",
+      "sources": "pwgpref07.md:20",
       "fold_applied": null
     },
     {
@@ -4300,7 +4302,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:nandal.",
       "review_required": true,
-      "sources": "pwgpref07.md:26",
+      "sources": "pwgpref07.md:28",
       "fold_applied": null
     },
     {
@@ -4312,7 +4314,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:nandav.",
       "review_required": true,
-      "sources": "pwgpref07.md:27",
+      "sources": "pwgpref07.md:29",
       "fold_applied": null
     },
     {
@@ -4324,7 +4326,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:past.",
       "review_required": true,
-      "sources": "pwgpref07.md:33",
+      "sources": "pwgpref07.md:35",
       "fold_applied": null
     },
     {
@@ -4336,7 +4338,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:run._Up.",
       "review_required": true,
-      "sources": "pwgpref07.md:35",
+      "sources": "pwgpref07.md:37",
       "fold_applied": null
     },
     {
@@ -4348,7 +4350,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:v._G_hy.",
       "review_required": true,
-      "sources": "pwgpref07.md:13",
+      "sources": "pwgpref07.md:15",
       "fold_applied": null
     },
     {
@@ -4360,7 +4362,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:v._r.",
       "review_required": true,
-      "sources": "pwgpref07.md:12",
+      "sources": "pwgpref07.md:14",
       "fold_applied": null
     },
     {
@@ -4372,7 +4374,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:KDr.",
       "review_required": true,
-      "sources": "pwgpref08.md:27",
+      "sources": "pwgpref08.md:12",
       "fold_applied": null
     },
     {
@@ -4384,7 +4386,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:abdar.",
       "review_required": true,
-      "sources": "pwgpref08.md:10",
+      "sources": "pwgpref08.md:12",
       "fold_applied": null
     },
     {
@@ -4396,7 +4398,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:atr.",
       "review_required": true,
-      "sources": "pwgpref16.md:17",
+      "sources": "pwgpref16.md:19",
       "fold_applied": null
     },
     {
@@ -4408,7 +4410,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:aun._K_t.",
       "review_required": true,
-      "sources": "pwgpref08.md:24",
+      "sources": "pwgpref08.md:26",
       "fold_applied": null
     },
     {
@@ -4420,7 +4422,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:iv.",
       "review_required": true,
-      "sources": "pwgpref08.md:26",
+      "sources": "pwgpref08.md:28",
       "fold_applied": null
     },
     {
@@ -4432,7 +4434,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:i_.",
       "review_required": true,
-      "sources": "pwgpref08.md:25",
+      "sources": "pwgpref08.md:27",
       "fold_applied": null
     },
     {
@@ -4444,7 +4446,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:l.",
       "review_required": true,
-      "sources": "pwgpref08.md:28",
+      "sources": "pwgpref08.md:30",
       "fold_applied": null
     },
     {
@@ -4456,7 +4458,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:uk._oder_ukas.",
       "review_required": true,
-      "sources": "pwgpref08.md:34",
+      "sources": "pwgpref08.md:36",
       "fold_applied": null
     },
     {
@@ -4468,7 +4470,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:vut.",
       "review_required": true,
-      "sources": "pwgpref08.md:33",
+      "sources": "pwgpref08.md:35",
       "fold_applied": null
     },
     {
@@ -4480,7 +4482,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:k.",
       "review_required": true,
-      "sources": "pwgpref08.md:12",
+      "sources": "pwgpref08.md:14",
       "fold_applied": null
     },
     {
@@ -4492,7 +4494,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:ka_.",
       "review_required": true,
-      "sources": "pwgpref16.md:16",
+      "sources": "pwgpref16.md:18",
       "fold_applied": null
     },
     {
@@ -4504,7 +4506,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:nt.",
       "review_required": true,
-      "sources": "pwgpref08.md:18",
+      "sources": "pwgpref08.md:20",
       "fold_applied": null
     },
     {
@@ -4516,7 +4518,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:k._oder_kar.",
       "review_required": true,
-      "sources": "pwgpref08.md:14",
+      "sources": "pwgpref08.md:16",
       "fold_applied": null
     },
     {
@@ -4528,7 +4530,7 @@
       "residual_class": "true_unused",
       "work_id": "prov:PWG:dhar.",
       "review_required": true,
-      "sources": "pwgpref08.md:31",
+      "sources": "pwgpref08.md:33",
       "fold_applied": null
     },
     {
@@ -4540,7 +4542,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:op.",
       "review_required": true,
-      "sources": "pwgpref08.md:79",
+      "sources": "pwgpref08.md:81",
       "fold_applied": null
     },
     {
@@ -4552,7 +4554,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:abd_rn.",
       "review_required": true,
-      "sources": "pwgpref08.md:11",
+      "sources": "pwgpref08.md:13",
       "fold_applied": null
     },
     {
@@ -4564,7 +4566,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:at._Br.",
       "review_required": true,
-      "sources": "pwgpref08.md:23",
+      "sources": "pwgpref08.md:25",
       "fold_applied": null
     },
     {
@@ -4576,7 +4578,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:atar._Up.",
       "review_required": true,
-      "sources": "pwgpref08.md:22",
+      "sources": "pwgpref08.md:24",
       "fold_applied": null
     },
     {
@@ -4588,7 +4590,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:r_ddhat.",
       "review_required": true,
-      "sources": "pwgpref16.md:18",
+      "sources": "pwgpref16.md:20",
       "fold_applied": null
     },
     {
@@ -4600,7 +4602,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:r_ddhaviv.",
       "review_required": true,
-      "sources": "pwgpref16.md:19",
+      "sources": "pwgpref16.md:21",
       "fold_applied": null
     },
     {
@@ -4612,7 +4614,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:vet_v._Up.",
       "review_required": true,
-      "sources": "pwgpref08.md:35",
+      "sources": "pwgpref08.md:37",
       "fold_applied": null
     },
     {
@@ -4624,7 +4626,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:k._Ch.",
       "review_required": true,
-      "sources": "pwgpref08.md:13",
+      "sources": "pwgpref08.md:15",
       "fold_applied": null
     },
     {
@@ -4636,7 +4638,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:nti_.",
       "review_required": true,
-      "sources": "pwgpref08.md:19",
+      "sources": "pwgpref08.md:21",
       "fold_applied": null
     },
     {
@@ -4648,7 +4650,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:r_g.",
       "review_required": true,
-      "sources": "pwgpref08.md:20",
+      "sources": "pwgpref08.md:22",
       "fold_applied": null
     },
     {
@@ -4660,7 +4662,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:r_g._Paddh.",
       "review_required": true,
-      "sources": "pwgpref08.md:21",
+      "sources": "pwgpref08.md:23",
       "fold_applied": null
     },
     {
@@ -4672,7 +4674,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:kh._Br.",
       "review_required": true,
-      "sources": "pwgpref08.md:15",
+      "sources": "pwgpref08.md:17",
       "fold_applied": null
     },
     {
@@ -4684,7 +4686,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:kh._G_hy.",
       "review_required": true,
-      "sources": "pwgpref08.md:16",
+      "sources": "pwgpref08.md:18",
       "fold_applied": null
     },
     {
@@ -4696,7 +4698,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:kh._r.",
       "review_required": true,
-      "sources": "pwgpref08.md:17",
+      "sources": "pwgpref08.md:19",
       "fold_applied": null
     },
     {
@@ -4708,7 +4710,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:g_rat.",
       "review_required": true,
-      "sources": "pwgpref08.md:32",
+      "sources": "pwgpref08.md:34",
       "fold_applied": null
     },
     {
@@ -4720,7 +4722,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:aim.",
       "review_required": true,
-      "sources": "pwgpref16.md:23",
+      "sources": "pwgpref16.md:25",
       "fold_applied": null
     },
     {
@@ -4732,7 +4734,7 @@
       "residual_class": "rare",
       "work_id": "prov:PWG:jotishat.",
       "review_required": true,
-      "sources": "pwgpref16.md:25",
+      "sources": "pwgpref16.md:27",
       "fold_applied": null
     },
     {
@@ -4744,7 +4746,7 @@
       "residual_class": "ambiguous",
       "work_id": "prov:PWG:R_ga-Tar.",
       "review_required": true,
-      "sources": "pwgpref10.md:37",
+      "sources": "pwgpref10.md:39",
       "fold_applied": null
     }
   ]

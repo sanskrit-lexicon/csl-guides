@@ -71,7 +71,7 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
-    "playwright": "^1.65.2"
+    "playwright": "^1.66.0"
   },
   "engines": {
     "node": ">=18.0"

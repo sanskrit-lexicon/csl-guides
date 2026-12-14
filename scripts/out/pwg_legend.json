@@ -1,6 +1,6 @@
 {
   "dict": "PWG",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "source": {
     "crosscheck_tsv": "scripts/out/pwg_pref_abbr_crosscheck.tsv",
     "decompose_tsv": "scripts/out/pwg_pref_only_decompose.tsv",
@@ -906,7 +906,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Gild._Bibl.",
       "review_required": true,
-      "sources": "pwgpref08.md:14",
+      "sources": "pwgpref08.md:58",
       "fold_applied": null
     },
     {
@@ -1002,7 +1002,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:H.",
       "review_required": true,
-      "sources": "pwgpref08.md:31",
+      "sources": "pwgpref08.md:65",
       "fold_applied": null
     },
     {
@@ -1890,7 +1890,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Lois.",
       "review_required": true,
-      "sources": "pwgpref09.md:14",
+      "sources": "pwgpref09.md:63",
       "fold_applied": null
     },
     {
@@ -2298,7 +2298,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:N.",
       "review_required": true,
-      "sources": "pwgpref09.md:35",
+      "sources": "pwgpref09.md:93",
       "fold_applied": null
     },
     {
@@ -3402,7 +3402,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Trik.",
       "review_required": true,
-      "sources": "pwgpref10.md:35",
+      "sources": "pwgpref10.md:86",
       "fold_applied": null
     },
     {
@@ -4014,7 +4014,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:Z._d._d._m._G.",
       "review_required": true,
-      "sources": "pwgpref11.md:19",
+      "sources": "pwgpref11.md:48",
       "fold_applied": null
     },
     {
@@ -4374,7 +4374,7 @@
       "residual_class": null,
       "work_id": "prov:PWG:KDr.",
       "review_required": true,
-      "sources": "pwgpref08.md:12",
+      "sources": "pwgpref08.md:29",
       "fold_applied": null
     },
     {

@@ -93,6 +93,11 @@ jobs:
             --exclude "openhumanitiesdata\.metajnl\.com"
             --exclude "doi\.org"
             --exclude "zenodo\.org"
+            # sanskrit.uohyd.ac.in (SCL symposium site) times out from hosted runners
+            # more often than not (16-12-2026 nightly: the ONLY failure across 980
+            # unique links, local full pass OK) — excluded as flaky, not gone,
+            # same rule as the 28-07-2026 exclusions above.
+            --exclude "sanskrit\.uohyd\.ac\.in"
             "./docs/**/*.md"
             "./docs/**/*.mdx"
             "./blog/**/*.md"

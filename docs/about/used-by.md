@@ -30,6 +30,7 @@ that place. All entries were checked on 27-12-2026.
 | [Digital Pāḷi Dictionary](https://github.com/digitalpalidictionary/dpd-db) | Cites AP90, BHS and MW through CDSL | [bibliography](https://github.com/digitalpalidictionary/dpd-db/blob/main/docs/bibliography.md) |
 | [indic-dict / stardict-sanskrit](https://github.com/indic-dict/stardict-sanskrit) | StarDict versions, made with [cologne-stardict](https://github.com/sanskrit-lexicon/cologne-stardict) | [README](https://github.com/indic-dict/stardict-sanskrit/blob/master/README.md) |
 | [desktop-dict](https://github.com/snskrt/desktop-dict) | MW and AP90 for the desktop | [README](https://github.com/snskrt/desktop-dict/blob/master/README.md) |
+| [PyCDSL](https://github.com/hrishikeshrt/PyCDSL) | Downloads the dictionaries and searches them from Python or the command line | [README](https://github.com/hrishikeshrt/PyCDSL#readme) |
 
 ## Add a project
 

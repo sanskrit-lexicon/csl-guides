@@ -7,7 +7,7 @@ sidebar_label: Publications
 
 # Publications & Bibliography
 
-_Created: 14-06-2026 · Last updated: 07-07-2026_
+_Created: 14-06-2026 · Last updated: 27-12-2026_
 
 ## How to cite CDSL
 
@@ -26,6 +26,17 @@ for acknowledging CDSL data reuse in a website or application.
   Sanskrit Computational Linguistics Symposium*. Walks through the four phases of digitizing
   and marking up the Monier-Williams dictionary.
   [HTML](https://www.sanskrit-lexicon.uni-koeln.de/talkMay2008/markingMonier.html)
+- **Scharf, Peter M.** *Sanskrit Lexical Sources: Digital Synthesis and Revision.* White paper
+  HG-50022-10, 29 September 2014. Final report on the project of 2010–2014.
+  [PDF](https://github.com/sanskrit-lexicon/COLOGNE/files/7098091/hg-50022-10.pdf.pdf)
+- **Patel, Dhaval.** "Normalizing headwords of Cologne digital dictionaries". Compares how the
+  dictionaries spell their headwords, and proposes one standard form, so that they can be linked.
+  The data is as of 31 October 2016.
+  [PDF](https://github.com/sanskrit-lexicon/COLOGNE/files/7098223/patel.pdf)
+- **Mondaca, Francisco, & Felix Rau.** "Transforming the Cologne Digital Sanskrit Dictionaries
+  into OntoLex-Lemon" (2020), *Proceedings of the 7th Workshop on Linked Data in Linguistics
+  (LDL-2020)*, Marseille, pp. 11–14.
+  [ACL Anthology](https://aclanthology.org/2020.ldl-1.2/)
 
 ## Ongoing record
 

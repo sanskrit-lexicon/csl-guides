@@ -63,6 +63,11 @@ jobs:
           # conference page) were confirmed live-broken on the far end across two independent
           # checks (a manual fetch and two separate workflow runs) on 28-07-2026 — excluded as
           # externally-owned outages, not links we can fix here. Revisit if they come back.
+          # vedaweb.uni-koeln.de returns HTTP 500 to browser agents (3/3 probes 29-12-2026,
+          # both a local lychee run and curl with this workflow's exact UA) and HTTP 418
+          # (Anubis/WAF bot-block, a state data-cards.mdx already documents) to everything
+          # else — externally-owned outage, same class as sarit/hss above; the used-by.md row
+          # itself is correct, revisit when the front page comes back.
           # doi.org and zenodo.org are the umbrella-DOI surface (10.5281/zenodo.21319331,
           # README badge + cite.mdx): the DOI itself resolves (302 verified 15-11-2026), but
           # Zenodo/doi.org infrastructure 403s automated clients — datacenter CI IPs and
@@ -94,6 +99,7 @@ jobs:
             --exclude "doi\.org"
             --exclude "zenodo\.org"
             --exclude "sanskrit\.uohyd\.ac\.in"
+            --exclude "vedaweb\.uni-koeln\.de"
             "./docs/**/*.md"
             "./docs/**/*.mdx"
             "./blog/**/*.md"
